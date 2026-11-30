@@ -21,7 +21,7 @@
 
 
 
-> 用户推荐开源 
+> 推荐你的开源项目 
 
 [推荐项目模版](https://github.com/OpenGithubs/github-weekly-rank/blob/main/recommend-template.md) >> [推荐项目](https://github.com/OpenGithubs/github-weekly-rank/blob/main/recommend/home.md)
 

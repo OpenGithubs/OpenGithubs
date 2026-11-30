@@ -12,12 +12,15 @@
 
 | 分类 | 推荐 | 推荐 | 推荐 |
 |---|---|---|---|
-| 🤖 Agent 框架 | [LangChain](https://github.com/langchain-ai/langchain) 编排层事实标准 | [AutoGen](https://github.com/microsoft/autogen) 多智能体对话 | [MetaGPT](https://github.com/geekan/MetaGPT) 一句话生成软件团队 |
-| 💻 AI 编程 | [Aider](https://github.com/Aider-AI/aider) 终端内结对编程 | [Continue](https://github.com/continuedev/continue) IDE 内可换模型 | [OpenHands](https://github.com/All-Hands-AI/OpenHands) 自主改代码 |
-| 🧠 本地推理 | [Ollama](https://github.com/ollama/ollama) 一行命令跑模型 | [llama.cpp](https://github.com/ggml-org/llama.cpp) 极致量化 | [vLLM](https://github.com/vllm-project/vllm) 高吞吐服务端 |
-| 📚 RAG 知识库 | [Dify](https://github.com/langgenius/dify) 可视化应用编排 | [RAGFlow](https://github.com/infiniflow/ragflow) 深度文档解析 | [LlamaIndex](https://github.com/run-llama/llama_index) 检索框架 |
-| 🎨 多模态生成 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) 节点式图像工作流 | [Diffusers](https://github.com/huggingface/diffusers) 扩散模型库 | [Langflow](https://github.com/langflow-ai/langflow) 低代码链编排 |
-| 🔌 AI 工具链 | [n8n](https://github.com/n8n-io/n8n) 自动化工作流 | [Browser Use](https://github.com/browser-use/browser-use) 让 Agent 操作浏览器 | [Firecrawl](https://github.com/mendableai/firecrawl) 网页转结构化数据 |
+| 🤖 AI Agent | [dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) DeepSeek智能体 | [anatomy](https://github.com/wheresryan22/anatomy) 交互示意Agent | [stitch-skills](https://github.com/google-labs-code/stitch-skills) Agent技能库 |
+| 💻 AI 编码 | [t3code](https://github.com/pingdotgg/t3code) 控制Claude Code | [rust-anything](https://github.com/erkamyaman/rust-anything) Rust增量迁移 | [cursor/plugins](https://github.com/cursor/plugins) Cursor插件规范 |
+| 🧩 AI 平台 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) DeepSeek移动端 | [orca](https://github.com/stablyai/orca) 多Bot集群管理 | [everything](https://github.com/HeyPuter/everything) 开源软件重写 |
+| 🔧 AI 工具 | [firecrawl](https://github.com/mendableai/firecrawl) 网页抓取基建 | [autoclip](https://github.com/zhouxiaoka/autoclip) AI视频剪辑 | [rea](https://github.com/morluto/rea) Agent逆向工程 |
+| 🧠 LLM推理 | [Ollama](https://github.com/ollama/ollama) 本地跑模型 | [llama.cpp](https://github.com/ggml-org/llama.cpp) 量化推理 | [vLLM](https://github.com/vllm-project/vllm) 高吞吐推理 |
+| 🎨 设计生成 | [artcraft](https://github.com/storytold/artcraft) 创作者渲染引擎 | [astryx](https://github.com/facebook/astryx) Agent设计系统 | [unslop](https://github.com/heydamir/unslop) UI设计转换 |
+| 📄 办公文档 | [wordcraft](https://github.com/storytold/wordcraft) Rust文字处理 | [univer](https://github.com/dream-num/univer) AI办公SDK | [pixelfx](https://github.com/patch-gg/pixelfx) 像素艺术特效 |
+| 📱 精选项目 | [aerial-tv](https://github.com/pengchujin/aerial-tv) Android TV桌面 | [Lichii](https://github.com/zortos293/Lichii) Switch2模拟器 | [cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) 数学知识图谱 |
+
 
 > 用户推荐开源
 

@@ -23,7 +23,7 @@
 
 > 推荐你的开源项目 
 
-[推荐项目模版](https://github.com/OpenGithubs/github-weekly-rank/blob/main/recommend-template.md) >> [推荐项目](https://github.com/OpenGithubs/github-weekly-rank/blob/main/recommend/home.md)
+[推荐项目模版](https://github.com/OpenGithubs/github-weekly-rank/blob/main/recommend-template.md) >> [推荐开源列表](https://github.com/OpenGithubs/Awesome-your-repos)
 
 | 2026-11-30 |  |  |  |  |
 |---|---|---|---|---|

@@ -23,9 +23,8 @@
 
 [推荐项目模版](https://github.com/OpenGithubs/github-weekly-rank/blob/main/recommend-template.md) >> [推荐项目列表](https://github.com/OpenGithubs/github-weekly-rank/blob/main/recommend/home.md)
 
-> 社区数据
+> 关注我们
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OpenGithubs&theme=holi)
 <img class="avatar-img " style="width:360px;height:200px;" src="contact.png" alt="">
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OpenGithubs&theme=holi)
 

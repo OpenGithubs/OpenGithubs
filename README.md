@@ -16,10 +16,9 @@
 | 💻 AI 编码 | [t3code](https://github.com/pingdotgg/t3code) 控制Claude Code | [rust-anything](https://github.com/erkamyaman/rust-anything) Rust增量迁移 | [cursor/plugins](https://github.com/cursor/plugins) Cursor插件规范 |
 | 🧩 AI 平台 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) DeepSeek移动端 | [orca](https://github.com/stablyai/orca) 多Bot集群管理 | [everything](https://github.com/HeyPuter/everything) 开源软件重写 |
 | 🔧 AI 工具 | [firecrawl](https://github.com/mendableai/firecrawl) 网页抓取基建 | [autoclip](https://github.com/zhouxiaoka/autoclip) AI视频剪辑 | [rea](https://github.com/morluto/rea) Agent逆向工程 |
-| 🧠 LLM推理 | [Ollama](https://github.com/ollama/ollama) 本地跑模型 | [llama.cpp](https://github.com/ggml-org/llama.cpp) 量化推理 | [vLLM](https://github.com/vllm-project/vllm) 高吞吐推理 |
 | 🎨 设计生成 | [artcraft](https://github.com/storytold/artcraft) 创作者渲染引擎 | [astryx](https://github.com/facebook/astryx) Agent设计系统 | [unslop](https://github.com/heydamir/unslop) UI设计转换 |
 | 📄 办公文档 | [wordcraft](https://github.com/storytold/wordcraft) Rust文字处理 | [univer](https://github.com/dream-num/univer) AI办公SDK | [pixelfx](https://github.com/patch-gg/pixelfx) 像素艺术特效 |
-| 📱 精选项目 | [aerial-tv](https://github.com/pengchujin/aerial-tv) Android TV桌面 | [Lichii](https://github.com/zortos293/Lichii) Switch2模拟器 | [cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) 数学知识图谱 |
+
 
 
 > 用户推荐开源

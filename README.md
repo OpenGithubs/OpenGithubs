@@ -21,7 +21,7 @@
 
 > **🫵推荐你的开源项目** 
 
-[推荐项目模版](https://github.com/OpenGithubs/github-weekly-rank/blob/main/recommend-template.md) >> [所有开源项目推荐列表](https://github.com/OpenGithubs/weekly/blob/main/recommend/README.md)
+ [所有开源项目推荐列表](https://github.com/OpenGithubs/weekly/blob/main/recommend/README.md)
 
 每周收集开源项目会通过不定期社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4039839316019691542)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 

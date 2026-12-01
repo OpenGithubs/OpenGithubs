@@ -1,6 +1,6 @@
 [Discover社区](https://discoverhub.cn): 推广你的产品和项目,让更多人看到！
 
-> **榜单**(更新于2026‑11‑30)
+> **榜单(更新于2026‑11‑30)**
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
@@ -19,14 +19,15 @@
 | 🎨 设计生成 | [artcraft](https://github.com/storytold/artcraft) 创作者渲染引擎 | [astryx](https://github.com/facebook/astryx) Agent设计系统 | [unslop](https://github.com/heydamir/unslop) UI设计转换 |
 | 📄 办公文档 | [wordcraft](https://github.com/storytold/wordcraft) Rust文字处理 | [univer](https://github.com/dream-num/univer) AI办公SDK | [pixelfx](https://github.com/patch-gg/pixelfx) 像素艺术特效 |
 
-> 🫵推荐你的开源项目 
+> **🫵推荐你的开源项目** 
 
 [推荐项目模版](https://github.com/OpenGithubs/github-weekly-rank/blob/main/recommend-template.md) >> [所有开源项目推荐列表](https://github.com/OpenGithubs/weekly/blob/main/recommend/README.md)
 
 每周收集开源项目会通过不定期社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4039839316019691542)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
-> 关注我们
+> **关注我们**
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OpenGithubs&theme=holi)
 <img class="avatar-img " style="width:360px;height:200px;" src="contact.png" alt="">
 
+[公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4039839316019691542)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn)

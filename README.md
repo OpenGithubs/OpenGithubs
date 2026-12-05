@@ -18,7 +18,7 @@
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
 
-| 推荐时间 | 作者 | 项目名 | 项目地址 | 项目简介 |
+| 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 项目简介 |
 |---|---|---|---|---|
 | 2026-12-05 | [erkamyaman](https://github.com/erkamyaman) ([#277](https://github.com/OpenGithubs/weekly/pull/277)) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) 🚀⭐ | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |
 | 2026-12-02 | [LingyiChen-AI](https://github.com/LingyiChen-AI) ([#256](https://github.com/OpenGithubs/weekly/pull/256)) | AI简历模拟面试平台 | [JadeAI](https://github.com/LingyiChen-AI/JadeAI) ⭐ | 开源 AI 简历编辑与模拟面试平台，提供简历模板、JD 匹配与 ATS 评分，支持 Docker 部署和本地桌面版。 |

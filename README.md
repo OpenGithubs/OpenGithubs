@@ -20,7 +20,7 @@
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
 
-| 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 项目简介 |
+| 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
 | 2026-12-05 | <img src="https://github.com/erkamyaman.png?size=24" width="24" height="24" alt="erkamyaman" /> [erkamyaman](https://github.com/erkamyaman) ([#277](https://github.com/OpenGithubs/weekly/pull/277)) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) 🚀⭐ | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |
 | 2026-12-02 | <img src="https://github.com/EthanYoQ.png?size=24" width="24" height="24" alt="EthanYoQ" /> [EthanYoQ](https://github.com/EthanYoQ) ([#257](https://github.com/OpenGithubs/weekly/pull/257)) | 长篇小说写作工作台 | [Pagekin](https://github.com/EthanYoQ/Pagekin) 🔥⭐ | 开源小说写作软件，将人物设定、章节规划、正文生成、审稿和修订整合在桌面工作流中。 |

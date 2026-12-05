@@ -2,7 +2,7 @@
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
-> **榜单(更新于2026‑12‑04)**
+> 一、**榜单数据(更新于2026‑12‑04)**
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
@@ -10,7 +10,7 @@
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [crossdesk](https://github.com/kunkundi/crossdesk) 轻量跨平台远程桌面 | [autoclip](https://github.com/zhouxiaoka/autoclip) AI长视频自动切片 | [stitch-skills](https://github.com/google-labs-code/stitch-skills) Agent技能库 |
 | 📆 [月榜](https://discoverhub.cn/trend/github/rank?type=7) | [anatomy](https://github.com/wheresryan22/anatomy) 交互式示意图生成 | [rea](https://github.com/morluto/rea) 智能逆向工程 | [wordcraft](https://github.com/storytold/wordcraft) Rust文字处理器 |
 
-> **🫵推荐你的开源项目** 
+> 二、**🫵推荐你的开源项目** 
 
 ➡️ [查看用户开源项目推荐列表](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
@@ -29,7 +29,7 @@
 | 2026-12-01 | [kochetkov-ma](https://github.com/kochetkov-ma) ([#246](https://github.com/OpenGithubs/weekly/pull/246)) | AI网页一键发布工具 | [brewpage-openapi](https://github.com/kochetkov-ma/brewpage-openapi) 👍 | 提供 BrewPage 发布 API 的 OpenAPI 规范和 MCP 服务器，让 AI Agent 发布网页、文件或 JSON 并获取分享链接。 |
 | 2026-12-01 | [jiji262](https://github.com/jiji262) ([#239](https://github.com/OpenGithubs/weekly/pull/239)) | 抖音智能体下载工具 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) 🔥⭐ | 为 AI Agent 与命令行提供抖音热榜、搜索、直播录制、转写及批量下载能力。 |
 
-> **社区项目推荐**
+> 三、**社区项目推荐**
 
 | 分类 | 推荐 | 推荐 | 推荐 |
 |---|---|---|---|
@@ -41,7 +41,7 @@
 | 📄 办公文档 | [wordcraft](https://github.com/storytold/wordcraft) Rust文字处理 | [univer](https://github.com/dream-num/univer) AI办公SDK | [pixelfx](https://github.com/patch-gg/pixelfx) 像素艺术特效 |
 
 
-> **关注我们**
+> 四、**关注我们**
 > 
 [公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn)
 

@@ -40,8 +40,11 @@
 
 
 > **关注我们**
+> 
+[公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn)
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OpenGithubs&theme=holi)
 <img class="avatar-img " style="width:360px;height:200px;" src="contact.png" alt="">
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OpenGithubs&theme=holi&animation=fade)
 
-[公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn)
+

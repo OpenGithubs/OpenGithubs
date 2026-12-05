@@ -33,7 +33,7 @@
 | 2026-12-01 | <img src="https://github.com/jiji262.png?size=24" width="24" height="24" alt="jiji262" /> [jiji262](https://github.com/jiji262) ([#239](https://github.com/OpenGithubs/weekly/pull/239)) | 抖音智能体下载工具 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) 🔥⭐ | 为 AI Agent 与命令行提供抖音热榜、搜索、直播录制、转写及批量下载能力。 |
 
 
-> 三、**社区项目推荐**
+> 三、**社区推荐**
 
 | 分类 | 推荐 | 推荐 | 推荐 |
 |---|---|---|---|

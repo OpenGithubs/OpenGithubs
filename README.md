@@ -1,8 +1,8 @@
 [**Discover社区**](https://discoverhub.cn): 帮助用户推广产品和开源项目,让更多人看到！现已收录**2000+**产品，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入社区🎉。
 
-➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
+> 一、**榜单数据**(更新于2026‑12‑04)
 
-> 一、**榜单数据)**(更新于2026‑12‑04
+➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
@@ -10,13 +10,13 @@
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [crossdesk](https://github.com/kunkundi/crossdesk) 轻量跨平台远程桌面 | [autoclip](https://github.com/zhouxiaoka/autoclip) AI长视频自动切片 | [stitch-skills](https://github.com/google-labs-code/stitch-skills) Agent技能库 |
 | 📆 [月榜](https://discoverhub.cn/trend/github/rank?type=7) | [anatomy](https://github.com/wheresryan22/anatomy) 交互式示意图生成 | [rea](https://github.com/morluto/rea) 智能逆向工程 | [wordcraft](https://github.com/storytold/wordcraft) Rust文字处理器 |
 
-> 二、**🫵推荐你的开源项目** 
+> 二、**🫵推荐你的开源项目** (更新于2026‑12‑05)
 
-➡️ [查看用户开源项目推荐列表](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+➡️ [查看所有用户推荐开源项目列表](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
-🏆 **作者热门推荐**:(更新于2026‑12‑05)
+🏆 **作者热门推荐**:
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
 

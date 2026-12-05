@@ -14,14 +14,16 @@
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
-🔥 **作者项目推荐**:(热门/实用/有趣)
+🏆 **作者项目推荐**:
 
-| 推荐时间 | 作者(PR) | 项目名 | 项目地址 | 项目简介 |
+标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐`
+
+| 推荐时间 | 作者 | 项目名 | 项目地址 | 项目简介 |
 |---|---|---|---|---|
-| 2026-12-05 | [erkamyaman (#277)](https://github.com/OpenGithubs/weekly/pull/277) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |
-| 2026-12-02 | [wybaby168 (#254)](https://github.com/OpenGithubs/weekly/pull/254) | 浏览器文件预览组件 | [File Viewer](https://github.com/flyfish-dev/file-viewer) | 企业与私有化环境中的纯前端文件预览组件，支持 Office、PDF、CAD 等格式。 |
-| 2026-12-01 | [Simon-He95 (#250)](https://github.com/OpenGithubs/weekly/pull/250) | 流式Markdown渲染器 | [Markstream](https://github.com/Simon-He95/markstream-vue) | 面向 AI 对话和长回复，支持未闭合语法与增量 Markdown 内容实时渲染。 |
-| 2026-12-01 | [jiji262 (#239)](https://github.com/OpenGithubs/weekly/pull/239) | 抖音智能体下载工具 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) | 为 AI Agent 与命令行提供抖音热榜、搜索、直播录制、转写及批量下载能力。 |
+| 2026-12-05 | [erkamyaman](https://github.com/erkamyaman) ([#277](https://github.com/OpenGithubs/weekly/pull/277)) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) 🚀⭐ | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |
+| 2026-12-02 | [wybaby168](https://github.com/wybaby168) ([#254](https://github.com/OpenGithubs/weekly/pull/254)) | 浏览器文件预览组件 | [File Viewer](https://github.com/flyfish-dev/file-viewer) ⭐ | 企业与私有化环境中的纯前端文件预览组件，支持 Office、PDF、CAD 等格式。 |
+| 2026-12-01 | [Simon-He95](https://github.com/Simon-He95) ([#250](https://github.com/OpenGithubs/weekly/pull/250)) | 流式Markdown渲染器 | [Markstream](https://github.com/Simon-He95/markstream-vue) 👍 | 面向 AI 对话和长回复，支持未闭合语法与增量 Markdown 内容实时渲染。 |
+| 2026-12-01 | [jiji262](https://github.com/jiji262) ([#239](https://github.com/OpenGithubs/weekly/pull/239)) | 抖音智能体下载工具 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) 🔥⭐ | 为 AI Agent 与命令行提供抖音热榜、搜索、直播录制、转写及批量下载能力。 |
 
 > **社区项目推荐**
 

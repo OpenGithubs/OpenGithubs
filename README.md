@@ -18,11 +18,15 @@
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
 
+已加入 JadeAI 和 BrewPage，并按合并时间倒序排列：
+
 | 推荐时间 | 作者 | 项目名 | 项目地址 | 项目简介 |
 |---|---|---|---|---|
 | 2026-12-05 | [erkamyaman](https://github.com/erkamyaman) ([#277](https://github.com/OpenGithubs/weekly/pull/277)) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) 🚀⭐ | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |
-| 2026-12-02 | [wybaby168](https://github.com/wybaby168) ([#254](https://github.com/OpenGithubs/weekly/pull/254)) | 浏览器文件预览组件 | [File Viewer](https://github.com/flyfish-dev/file-viewer) ⭐ | 企业与私有化环境中的纯前端文件预览组件，支持 Office、PDF、CAD 等格式。 |
+| 2026-12-02 | [LingyiChen-AI](https://github.com/LingyiChen-AI) ([#256](https://github.com/OpenGithubs/weekly/pull/256)) | AI简历模拟面试平台 | [JadeAI](https://github.com/LingyiChen-AI/JadeAI) ⭐ | 开源 AI 简历编辑与模拟面试平台，提供简历模板、JD 匹配与 ATS 评分，支持 Docker 部署和本地桌面版。 |
+| 2026-12-02 | [wybaby168](https://github.com/wybaby168) ([#254](https://github.com/OpenGithubs/weekly/pull/254)) | 浏览器文件预览组件 | [File Viewer](https://github.com/flyfish-dev/file-viewer) 👍 | 企业与私有化环境中的纯前端文件预览组件，支持 Office、PDF、CAD 等格式。 |
 | 2026-12-01 | [Simon-He95](https://github.com/Simon-He95) ([#250](https://github.com/OpenGithubs/weekly/pull/250)) | 流式Markdown渲染器 | [Markstream](https://github.com/Simon-He95/markstream-vue) 👍 | 面向 AI 对话和长回复，支持未闭合语法与增量 Markdown 内容实时渲染。 |
+| 2026-12-01 | [kochetkov-ma](https://github.com/kochetkov-ma) ([#246](https://github.com/OpenGithubs/weekly/pull/246)) | AI网页一键发布工具 | [brewpage-openapi](https://github.com/kochetkov-ma/brewpage-openapi) 👍 | 提供 BrewPage 发布 API 的 OpenAPI 规范和 MCP 服务器，让 AI Agent 发布网页、文件或 JSON 并获取分享链接。 |
 | 2026-12-01 | [jiji262](https://github.com/jiji262) ([#239](https://github.com/OpenGithubs/weekly/pull/239)) | 抖音智能体下载工具 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) 🔥⭐ | 为 AI Agent 与命令行提供抖音热榜、搜索、直播录制、转写及批量下载能力。 |
 
 > **社区项目推荐**

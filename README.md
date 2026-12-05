@@ -18,8 +18,6 @@
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
 
-已加入 JadeAI 和 BrewPage，并按合并时间倒序排列：
-
 | 推荐时间 | 作者 | 项目名 | 项目地址 | 项目简介 |
 |---|---|---|---|---|
 | 2026-12-05 | [erkamyaman](https://github.com/erkamyaman) ([#277](https://github.com/OpenGithubs/weekly/pull/277)) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) 🚀⭐ | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |

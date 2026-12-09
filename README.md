@@ -6,7 +6,7 @@
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [larp](https://github.com/gamingwithhomie/larp) Xbox Series 转 Windows D3D12 兼容层 | [magnitude](https://github.com/magnitudedev/magnitude) 本地模型推理服务端 | [forma](https://github.com/wrong-nebula/forma) 轻量无头 Blender 引擎 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [larp](https://github.com/gamingwithhomie/larp) Xbox转 Windows D3D12 兼容层 | [magnitude](https://github.com/magnitudedev/magnitude) 本地模型推理服务端 | [forma](https://github.com/wrong-nebula/forma) 轻量无头 Blender 引擎 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [autoclip](https://github.com/zhouxiaoka/autoclip) AI 视频高光自动剪辑 | [unslop](https://github.com/heydamir/unslop) Claude 界面优化技能 | [rust-anything](https://github.com/erkamyaman/rust-anything) Rust 渐进迁移工具 |
 | 📆 [月榜](https://discoverhub.cn/trend/github/rank?type=7) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) DeepSeek 移动端 | [artcraft](https://github.com/storytold/artcraft) 创作者渲染引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 交互式示意图生成 |
 

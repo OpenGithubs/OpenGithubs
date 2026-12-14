@@ -1,6 +1,6 @@
 [**Discover社区**](https://discoverhub.cn): 帮助用户推广产品和开源项目,让更多人看到！现已收录2000+产品项目，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入社区🎉。
 
-> 一、**榜单数据**(更新于2026-12-14 15:06 UTC+8)
+> 一、**榜单数据**(更新于2026-12-14)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 

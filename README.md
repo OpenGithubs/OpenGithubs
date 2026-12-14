@@ -6,9 +6,9 @@
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3)（截至 2026-12-13） | [iDroid](https://github.com/tiann/iDroid) 在 Android 设备上运行 iOS 应用 | [vodka](https://github.com/skuza-oss/vodka) 高性能 Windows D3D12 Xbox Series 兼容层与桌面启动器 | [forma](https://github.com/wrong-nebula/forma) 轻量无头 Blender 引擎，面向 AI 智能体 3D 创作 |
-| 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5)（截至 2026-12-13） | [larp](https://github.com/gamingwithhomie/larp) Xbox Series 转 Windows D3D12 兼容层 | [forma](https://github.com/wrong-nebula/forma) 轻量无头 Blender 引擎，面向 AI 智能体 3D 创作 | [iDroid](https://github.com/tiann/iDroid) 在 Android 设备上运行 iOS 应用 |
-| 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6)（截至 2026-11-30） | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 轻量版 DeepSeek Harness，支持手机本地运行及远程操控电脑端服务 | [artcraft](https://github.com/storytold/artcraft) 面向艺术家、设计师与影视创作者的创作引擎 | [anatomy](https://github.com/wheresryan22/anatomy) Claude Code 技能，可将技术构思转为交互式等距机械图 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [iDroid](https://github.com/tiann/iDroid) 安卓运行iOS应用 | [vodka](https://github.com/skuza-oss/vodka) Xbox兼容层启动器 | [forma](https://github.com/wrong-nebula/forma) 轻量Blender引擎 |
+| 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [larp](https://github.com/gamingwithhomie/larp) Xbox兼容层移植工具 | [forma](https://github.com/wrong-nebula/forma) 轻量Blender引擎 | [iDroid](https://github.com/tiann/iDroid) 安卓运行iOS应用 |
+| 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
 > 二、**🫵推荐你的开源项目** 
 

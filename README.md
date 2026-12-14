@@ -1,14 +1,13 @@
 [**Discover社区**](https://discoverhub.cn): 帮助用户推广产品和开源项目,让更多人看到！现已收录2000+产品项目，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入社区🎉。
 
-> 一、**榜单数据**(更新于2026‑12‑10)
+> 一、**榜单数据**(更新于2026‑12‑14)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [larp](https://github.com/gamingwithhomie/larp) Xbox转 Windows D3D12 兼容层 | [magnitude](https://github.com/magnitudedev/magnitude) 本地模型推理服务端 | [forma](https://github.com/wrong-nebula/forma) 轻量无头 Blender 引擎 |
-| 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [autoclip](https://github.com/zhouxiaoka/autoclip) AI 视频高光自动剪辑 | [unslop](https://github.com/heydamir/unslop) Claude 界面优化技能 | [rust-anything](https://github.com/erkamyaman/rust-anything) Rust 渐进迁移工具 |
-| 📆 [月榜](https://discoverhub.cn/trend/github/rank?type=7) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) DeepSeek 移动端 | [artcraft](https://github.com/storytold/artcraft) 创作者渲染引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 交互式示意图生成 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [iDroid](https://github.com/tiann/iDroid) 在 Android 设备上运行 iOS 应用 | [vodka](https://github.com/skuza-oss/vodka) 高性能 Windows D3D12 Xbox Series 兼容层与桌面启动器 | [forma](https://github.com/wrong-nebula/forma) 轻量无头 Blender 引擎，面向 AI 智能体 3D 创作 |
+| 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [larp](https://github.com/gamingwithhomie/larp) Xbox Series 转 Windows D3D12 兼容层 | [forma](https://github.com/wrong-nebula/forma) 轻量无头 Blender 引擎，面向 AI 智能体 3D 创作 | [iDroid](https://github.com/tiann/iDroid) 在 Android 设备上运行 iOS 应用 |
 
 > 二、**🫵推荐你的开源项目** 
 

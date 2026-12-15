@@ -1,12 +1,12 @@
 [**Discover社区**](https://discoverhub.cn): 帮助用户推广产品和开源项目,让更多人看到！现已收录2000+产品项目，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入社区🎉。
 
-> 一、**榜单数据**(更新于2026-12-14)
+> 一、**榜单数据**(更新于2026-12-15)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [iDroid](https://github.com/tiann/iDroid) 安卓运行iOS应用 | [vodka](https://github.com/skuza-oss/vodka) Xbox兼容层启动器 | [forma](https://github.com/wrong-nebula/forma) 轻量Blender引擎 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [vodka](https://github.com/skuza-oss/vodka) Xbox兼容层启动工具 | [iDroid](https://github.com/tiann/iDroid) 安卓原生运行iOS应用 | [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) 数据隐私删除工具 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [larp](https://github.com/gamingwithhomie/larp) Xbox兼容层移植工具 | [forma](https://github.com/wrong-nebula/forma) 轻量Blender引擎 | [iDroid](https://github.com/tiann/iDroid) 安卓运行iOS应用 |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 

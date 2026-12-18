@@ -1,12 +1,12 @@
 [**Discover社区**](https://discoverhub.cn): 帮助用户推广产品和开源项目,让更多人看到！现已收录2000+产品项目，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入社区🎉。
 
-> 一、**榜单数据**(更新于2026-12-15)
+> 一、**榜单数据**(更新于2026-12-18)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [vodka](https://github.com/skuza-oss/vodka) Xbox兼容层启动工具 | [iDroid](https://github.com/tiann/iDroid) 安卓原生运行iOS应用 | [f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) 数据隐私删除工具 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [opensky](https://github.com/saadkamal/opensky) AI桌面语音控制代理 | [vodka](https://github.com/skuza-oss/vodka) Xbox兼容层启动工具 | [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) AI音乐生成开源模型 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [larp](https://github.com/gamingwithhomie/larp) Xbox兼容层移植工具 | [forma](https://github.com/wrong-nebula/forma) 轻量Blender引擎 | [iDroid](https://github.com/tiann/iDroid) 安卓运行iOS应用 |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
@@ -20,8 +20,13 @@
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
 
+📅 本榜单按月展示，每月1号重新累积，每天至少推荐1位作者。
+
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-18 | <img src="https://github.com/Nezhinskiy.png?size=24" width="24" height="24" alt="Nezhinskiy" /> [Nezhinskiy](https://github.com/Nezhinskiy) ([#377](https://github.com/OpenGithubs/weekly/pull/377)) | 编码代理并行测试内存队列 | [Robosled](https://github.com/robosled/robosled) | Rust写的命令行队列，记住每条命令内存占用，等机器空出足够内存再启动下一条。 |
+| 2026-12-18 | <img src="https://github.com/asldja101.png?size=24" width="24" height="24" alt="asldja101" /> [asldja101](https://github.com/asldja101) ([#370](https://github.com/OpenGithubs/weekly/pull/370)) | AI直接读画改DWG图纸工具 | [Maiyulao CAD](https://github.com/daugf2527/maiyulao-cad) | 纯Rust单文件MCP工具，脱离AutoCAD让AI读、画、改DWG/DXF图纸。 |
+| 2026-12-18 | <img src="https://github.com/afjcjsbx.png?size=24" width="24" height="24" alt="afjcjsbx" /> [afjcjsbx](https://github.com/afjcjsbx) ([#368](https://github.com/OpenGithubs/weekly/pull/368)) | Go超轻量个人AI助手 | [PicoClaw](https://github.com/afjcjsbx/picoclaw) | Go写的超轻量个人AI助手，单文件二进制，内存占用10-20MB。 |
 | 2026-12-15 | <img src="https://github.com/HaopengZhang96.png?size=24" width="24" height="24" alt="HaopengZhang96" /> [HaopengZhang96](https://github.com/HaopengZhang96) ([#340](https://github.com/OpenGithubs/weekly/pull/340)) | 大模型在线自蒸馏校准工具 | [ECOS](https://github.com/AMAP-ML/ECOS) | 提供大模型在线自蒸馏训练与评测代码，并校准训练目标分布。 |
 | 2026-12-14 | <img src="https://github.com/yagcioglutoprak.png?size=24" width="24" height="24" alt="yagcioglutoprak" /> [yagcioglutoprak](https://github.com/yagcioglutoprak) ([#337](https://github.com/OpenGithubs/weekly/pull/337)) | Claude Code与Codex项目记忆共享工具 | [crossmem](https://github.com/yagcioglutoprak/crossmem) | 让 Claude Code 与 Codex 共享项目笔记，支持 MCP 读写。 |
 | 2026-12-14 | <img src="https://github.com/Dreamt-Deer-Waking-Fish.png?size=24" width="24" height="24" alt="Dreamt-Deer-Waking-Fish" /> [Dreamt-Deer-Waking-Fish](https://github.com/Dreamt-Deer-Waking-Fish) ([#336](https://github.com/OpenGithubs/weekly/pull/336)) | 顶刊规范科研绘图工作台 | [SciPlot Studio](https://github.com/Dreamt-Deer-Waking-Fish/sciplot-studio) | 浏览器本地生成符合顶刊规范的 Matplotlib 科研绘图源码。 |

@@ -5,19 +5,20 @@
 #   bash github_info.sh pr owner/repo <pr_number> [<pr_number> ...]
 set -u
 
+CURL_OPTS=(--connect-timeout 10 --max-time 30 --retry 2 --retry-delay 1 -s)
 if [ -n "${GITHUB_TOKEN:-}" ]; then
   api() {
-    curl -s -H "Authorization: Bearer ${GITHUB_TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/$1"
+    curl "${CURL_OPTS[@]}" -H "Authorization: Bearer ${GITHUB_TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/$1"
   }
   api_raw() {
-    curl -s -H "Authorization: Bearer ${GITHUB_TOKEN}" "https://raw.githubusercontent.com/$1/HEAD/README.md"
+    curl "${CURL_OPTS[@]}" -H "Authorization: Bearer ${GITHUB_TOKEN}" "https://raw.githubusercontent.com/$1/HEAD/README.md"
   }
 else
   api() {
-    curl -s -H "Accept: application/vnd.github+json" "https://api.github.com/$1"
+    curl "${CURL_OPTS[@]}" -H "Accept: application/vnd.github+json" "https://api.github.com/$1"
   }
   api_raw() {
-    curl -s "https://raw.githubusercontent.com/$1/HEAD/README.md"
+    curl "${CURL_OPTS[@]}" "https://raw.githubusercontent.com/$1/HEAD/README.md"
   }
 fi
 
@@ -62,7 +63,7 @@ print("#%-4s created(UTC+8)=%s  merged(UTC+8)=%s  @%s  %s" % (
     [ "$boards" = "all" ] && boards="daily weekly monthly"
     for b in $boards; do
       echo "== $b =="
-      api_raw "repos/discoverhubgroup/product-${b}-rank/readme" | python3 "$script_dir/parse_rank.py" "$b" "${TOP_N:-3}"
+      api_raw "discoverhubgroup/product-${b}-rank" | python3 "$script_dir/parse_rank.py" "$b" "${TOP_N:-3}"
     done
     ;;
   *)

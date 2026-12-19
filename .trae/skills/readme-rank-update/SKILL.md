@@ -104,7 +104,7 @@ bash scripts/github_info.sh repo owner/name [...]           # stars、created_at
 bash scripts/github_info.sh pr owner/repo <pr_number> [...]  # created/merged(UTC+8)、作者、标题
 ```
 
-`scripts/parse_rank.py` 由 rank 模式内部调用，也可单独使用（README 文本走 stdin）。有 `GITHUB_TOKEN` 环境变量时自动带上，避免限流。
+`scripts/parse_rank.py` 由 rank 模式内部调用，也可单独使用：`python3 scripts/parse_rank.py weekly 3`（自动拉取）；README 文本走 stdin 时同样适用。榜单正文经 `raw.githubusercontent.com` 读取，不受 API 限流；`repo`/`pr` 模式走 API，有 `GITHUB_TOKEN` 时自动带上。
 
 ## 回复用户时的输出
 

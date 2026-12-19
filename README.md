@@ -1,12 +1,12 @@
 [**Discover社区**](https://discoverhub.cn): 帮助用户推广产品和开源项目,让更多人看到！现已收录2000+产品项目，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入社区🎉。
 
-> 一、**榜单数据**(更新于2026-12-18)
+> 一、**榜单数据**(更新于2026-12-19)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [opensky](https://github.com/saadkamal/opensky) AI桌面语音控制代理 | [vodka](https://github.com/skuza-oss/vodka) Xbox兼容层启动工具 | [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) AI音乐生成开源模型 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [opensky](https://github.com/saadkamal/opensky) AI桌面语音控制代理 | [DeskDive](https://github.com/lymvista/DeskDive) 轻量远程桌面控制工具 | [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) AI音乐生成开源模型 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [larp](https://github.com/gamingwithhomie/larp) Xbox兼容层移植工具 | [forma](https://github.com/wrong-nebula/forma) 轻量Blender引擎 | [iDroid](https://github.com/tiann/iDroid) 安卓运行iOS应用 |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
@@ -24,6 +24,9 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-19 | <img src="https://github.com/hsd221.png?size=24" width="24" height="24" alt="hsd221" /> [hsd221](https://github.com/hsd221) ([#393](https://github.com/OpenGithubs/weekly/pull/393)) | 安卓手机MCP桥接工具 | [android-phone-bridge](https://github.com/hsd221/android-phone-bridge) ✨ | 自托管免Root的MCP桥接，让AI Agent经蜂窝网直接操作Android手机。 |
+| 2026-12-19 | <img src="https://github.com/ExplosiveCoderflome.png?size=24" width="24" height="24" alt="ExplosiveCoderflome" /> [ExplosiveCoderflome](https://github.com/ExplosiveCoderflome) ([#392](https://github.com/OpenGithubs/weekly/pull/392)) | AI长篇小说创作工作台 | [AI-Novel-Writing-Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) 🔥 | 从一句灵感规划人物与章节，逐章写出完整长篇，作者全程可控。 |
+| 2026-12-18 | <img src="https://github.com/surpaimb.png?size=24" width="24" height="24" alt="surpaimb" /> [surpaimb](https://github.com/surpaimb) ([#388](https://github.com/OpenGithubs/weekly/pull/388)) | iOS内嵌DeepSeek智能体SDK | [deepseek-harness-ios](https://github.com/surpaimb/deepseek-harness-ios) ✨ | 把DeepSeek Harness打包进App，支持流式会话、工具审批与重启续聊。 |
 | 2026-12-17 | <img src="https://github.com/Nezhinskiy.png?size=24" width="24" height="24" alt="Nezhinskiy" /> [Nezhinskiy](https://github.com/Nezhinskiy) ([#377](https://github.com/OpenGithubs/weekly/pull/377)) | 编码代理并行测试内存队列 | [Robosled](https://github.com/robosled/robosled) ✨ | Rust写的命令行队列，记住每条命令内存占用，等机器空出足够内存再启动下一条。 |
 | 2026-12-17 | <img src="https://github.com/asldja101.png?size=24" width="24" height="24" alt="asldja101" /> [asldja101](https://github.com/asldja101) ([#370](https://github.com/OpenGithubs/weekly/pull/370)) | AI直接读画改DWG图纸工具 | [Maiyulao CAD](https://github.com/daugf2527/maiyulao-cad) 🚀 | 纯Rust单文件MCP工具，脱离AutoCAD让AI读、画、改DWG/DXF图纸。 |
 | 2026-12-16 | <img src="https://github.com/afjcjsbx.png?size=24" width="24" height="24" alt="afjcjsbx" /> [afjcjsbx](https://github.com/afjcjsbx) ([#368](https://github.com/OpenGithubs/weekly/pull/368)) | Go超轻量个人AI助手 | [PicoClaw](https://github.com/afjcjsbx/picoclaw) 👍 | Go写的超轻量个人AI助手，单文件二进制，内存占用10-20MB。 |

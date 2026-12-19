@@ -14,6 +14,7 @@
 """
 
 import datetime
+import os
 import re
 import sys
 import urllib.request
@@ -38,15 +39,31 @@ for arg in sys.argv[1:]:
     elif arg.isdigit():
         top_n = int(arg)
 
-text = sys.stdin.read()
-if not text.strip():
+text = sys.stdin.buffer.read().decode("utf-8", "replace")
+if not text.strip() or text.lstrip().startswith("404: Not Found"):
     repo = SOURCES[board].split("github.com/")[1]
-    url = "https://raw.githubusercontent.com/%s/HEAD/README.md" % repo
-    req = urllib.request.Request(url, headers={"User-Agent": "readme-rank-update"})
-    try:
-        text = urllib.request.urlopen(req, timeout=20).read().decode("utf-8")
-    except Exception as exc:
-        sys.exit("ERROR: 拉取 %s 失败: %s" % (url, exc))
+    urls = [
+        "https://raw.githubusercontent.com/%s/HEAD/README.md" % repo,
+        "https://api.github.com/repos/%s/readme" % repo,
+    ]
+    last = None
+    for url in urls:
+        for _ in range(2):
+            headers = {"User-Agent": "readme-rank-update", "Accept": "application/vnd.github.raw"}
+            token = os.environ.get("GITHUB_TOKEN")
+            if token:
+                headers["Authorization"] = "Bearer %s" % token
+            req = urllib.request.Request(url, headers=headers)
+            try:
+                text = urllib.request.urlopen(req, timeout=15).read().decode("utf-8")
+                break
+            except Exception as exc:
+                last = exc
+                text = ""
+        if text.strip() and not text.lstrip().startswith("404: Not Found"):
+            break
+    if not text.strip() or text.lstrip().startswith("404: Not Found"):
+        sys.exit("ERROR: 未取到 %s 的 README（%s）" % (SOURCES[board], last))
 
 label = CADENCE[board]
 edition = re.search(r"^##\s+(\d{4}\.\d{2}\.\d{2})\s+最佳产品", text, re.M)

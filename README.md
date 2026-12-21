@@ -1,6 +1,14 @@
 [**Discover社区**](https://discoverhub.cn): 帮助用户推广产品和开源项目,让更多人看到！现已收录2000+产品项目，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入社区🎉。
 
-> 一、**榜单数据**(更新于2026-12-21)
+> 一、 **Github 期刊速览**：
+
+| 类型 | 展示时间 | 日期速览 |
+|---|---|---|
+| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-20`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261220.md) [`12-19`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261219.md) [`12-18`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261218.md) [`12-17`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261217.md) [`12-16`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261216.md) [`12-15`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261215.md) [`12-14`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261214.md) |
+| 🗓 [Github周刊](https://github.com/OpenGithubs/github-weekly-rank) | 近 6 周 | [`12-21`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) [`12-14`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) [`12-07`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) [`11-30`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261130.md) [`11-24`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) [`11-16`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261116.md) |
+| 🗓 [Github月刊](https://github.com/OpenGithubs/github-monthly-rank) | 上月及前 5 个月 | [`11月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/11.md) [`10月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/10.md) [`09月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/09.md) [`08月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/08.md) [`07月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/07.md) [`06月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/06.md) |
+
+> 二、**社区榜单数据**(更新于2026-12-21)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
@@ -10,7 +18,8 @@
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [freefall](https://github.com/walidboulanouar/freefall) 语音操控电脑桌面代理 | [forma](https://github.com/wrong-nebula/forma) AI智能体无头Blender引擎 | [rattle](https://github.com/anthropics/rattle) 端到端可验证系统语言 |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
-> 二、**🫵推荐你的开源项目** 
+
+> 三、**🫵推荐你的开源项目** 
 
 ➡️ [用户推荐项目列表 (127个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
@@ -52,7 +61,7 @@
 | 2026-12-01 | <img src="https://github.com/jiji262.png?size=24" width="24" height="24" alt="jiji262" /> [jiji262](https://github.com/jiji262) ([#239](https://github.com/OpenGithubs/weekly/pull/239)) | 抖音智能体下载工具 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) 🔥⭐ | 为 AI Agent 与命令行提供抖音热榜、搜索、直播录制、转写及批量下载能力。 |
 
 
-> 三、**社区推荐**
+> 四、**社区推荐**
 
 | 分类 | 推荐 | 推荐 | 推荐 |
 |---|---|---|---|
@@ -64,7 +73,7 @@
 | 📄 办公文档 | [wordcraft](https://github.com/storytold/wordcraft) Rust文字处理 | [univer](https://github.com/dream-num/univer) AI办公SDK | [pixelfx](https://github.com/patch-gg/pixelfx) 像素艺术特效 |
 
 
-> 四、**关注我们**
+> 五、**关注&联系我们**
 > 
 [公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn)
 

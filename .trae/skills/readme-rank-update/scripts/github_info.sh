@@ -28,6 +28,9 @@ mode="${1:-}"
 shift || true
 
 case "$mode" in
+  count)
+    api_raw "OpenGithubs/weekly" | grep -oE '用户推荐项目列表 *\([0-9]+个\)' | head -1
+    ;;
   repo)
     for r in "$@"; do
       api "repos/$r" | python3 -c '

@@ -1,13 +1,13 @@
 [**Discover社区**](https://discoverhub.cn): 帮助用户推广产品和开源项目,让更多人看到！现已收录2000+产品项目，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入社区🎉。
 
-> 一、**榜单数据**(更新于2026-12-19)
+> 一、**榜单数据**(更新于2026-12-21)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [opensky](https://github.com/saadkamal/opensky) AI桌面语音控制代理 | [DeskDive](https://github.com/lymvista/DeskDive) 轻量远程桌面控制工具 | [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) AI音乐生成开源模型 |
-| 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [larp](https://github.com/gamingwithhomie/larp) Xbox兼容层移植工具 | [forma](https://github.com/wrong-nebula/forma) 轻量Blender引擎 | [iDroid](https://github.com/tiann/iDroid) 安卓运行iOS应用 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [rattle](https://github.com/anthropics/rattle) 端到端可验证系统语言 | [NoModem](https://github.com/jonathanmuller/NoModem) 无模组无卡实现4G上网 | [humanoit](https://github.com/azakhary/humanoit) 开源3D角色雕刻编辑器 |
+| 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [freefall](https://github.com/walidboulanouar/freefall) 语音操控电脑桌面代理 | [forma](https://github.com/wrong-nebula/forma) AI智能体无头Blender引擎 | [rattle](https://github.com/anthropics/rattle) 端到端可验证系统语言 |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
 > 二、**🫵推荐你的开源项目** 
@@ -24,6 +24,8 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-21 | <img src="https://github.com/arctan303.png?size=24" width="24" height="24" alt="arctan303" /> [arctan303](https://github.com/arctan303) ([#406](https://github.com/OpenGithubs/weekly/pull/406)) | 零运维私人流媒体音乐站 | [FlareTune](https://github.com/arctan303/FlareTune) ✨ | 基于Cloudflare Workers与R2一键部署，Web与安卓双端听歌，免VPS运维。 |
+| 2026-12-20 | <img src="https://github.com/HuChengSheng.png?size=24" width="24" height="24" alt="HuChengSheng" /> [HuChengSheng](https://github.com/HuChengSheng) ([#400](https://github.com/OpenGithubs/weekly/pull/400)) | Rust高性能内网穿透工具 | [rfrp](https://github.com/HuChengSheng/rfrp) ✨ | 兼容frp可混合部署，原生模式吞吐比frp高50.6%。 |
 | 2026-12-19 | <img src="https://github.com/hsd221.png?size=24" width="24" height="24" alt="hsd221" /> [hsd221](https://github.com/hsd221) ([#393](https://github.com/OpenGithubs/weekly/pull/393)) | 安卓手机MCP桥接工具 | [android-phone-bridge](https://github.com/hsd221/android-phone-bridge) ✨ | 自托管免Root的MCP桥接，让AI Agent经蜂窝网直接操作Android手机。 |
 | 2026-12-19 | <img src="https://github.com/ExplosiveCoderflome.png?size=24" width="24" height="24" alt="ExplosiveCoderflome" /> [ExplosiveCoderflome](https://github.com/ExplosiveCoderflome) ([#392](https://github.com/OpenGithubs/weekly/pull/392)) | AI长篇小说创作工作台 | [AI-Novel-Writing-Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) 🔥 | 从一句灵感规划人物与章节，逐章写出完整长篇，作者全程可控。 |
 | 2026-12-18 | <img src="https://github.com/surpaimb.png?size=24" width="24" height="24" alt="surpaimb" /> [surpaimb](https://github.com/surpaimb) ([#388](https://github.com/OpenGithubs/weekly/pull/388)) | iOS内嵌DeepSeek智能体SDK | [deepseek-harness-ios](https://github.com/surpaimb/deepseek-harness-ios) ✨ | 把DeepSeek Harness打包进App，支持流式会话、工具审批与重启续聊。 |

@@ -29,7 +29,16 @@ shift || true
 
 case "$mode" in
   count)
-    api_raw "OpenGithubs/weekly" | grep -oE '用户推荐项目列表 *\([0-9]+个\)' | head -1
+    out="$(curl "${CURL_OPTS[@]}" "https://raw.githubusercontent.com/OpenGithubs/weekly/main/recommedlist-Readme.md")"
+    if [ -z "$out" ]; then
+      out="$(curl "${CURL_OPTS[@]}" -H "Accept: application/vnd.github.raw" \
+        "https://api.github.com/repos/OpenGithubs/weekly/contents/recommedlist-Readme.md")"
+    fi
+    if [ -z "$out" ]; then
+      echo "ERROR: 未取到推荐列表，保留 README 原数量" >&2
+      exit 1
+    fi
+    printf '%s' "$out" | grep -oE '用户推荐项目列表 *[(（][0-9]+个[)）]' | head -1
     ;;
   repo)
     for r in "$@"; do

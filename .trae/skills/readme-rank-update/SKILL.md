@@ -11,7 +11,7 @@ description: 更新 OpenGithubs README 的榜单数据与作者热门推荐表�
 
 | 场景 | 最少输入 | 自动补齐，无需提供 |
 |---|---|---|
-| 更新榜单 | 一句"更新榜单数据" | 期次日期、三个榜各前三、项目地址、8-10 字描述、更新日期、三榜各自是否到更新日 |
+| 更新榜单 | 一句"更新榜单数据" | 期次日期、三个榜各前三、项目地址、8-10 字描述、更新日期、三榜各自是否到更新日、推荐列表最新数量 |
 | 新增作者推荐 | PR 链接，可多个 | 作者、推荐时间、项目地址、项目名、简介、标签、排序位置 |
 | 只更新单个榜 | 指明 日榜/周榜/月榜 | 其余榜单保持原样 |
 
@@ -91,6 +91,19 @@ bash scripts/github_info.sh pr OpenGithubs/weekly 377 370 368
 📅 本榜单按月展示，每月1号重新累积，每天至少推荐1位作者。
 ```
 
+## 步骤 3 — 推荐列表数量同步
+
+第 15 行链接文字里的数量要跟着源文件走，不要手写死：
+
+```bash
+bash scripts/github_info.sh count
+# 输出示例：用户推荐项目列表 (127个)
+```
+
+- 数据来源：`https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md` 的标题 `## 二、用户推荐项目列表 (N个)`。
+- 把 README 写成 `➡️ [用户推荐项目列表 (N个)](源链接)`，链接指向同一地址，只改数字。
+- 脚本失败（网络问题）时，用 WebFetch 取源文件标题确认；仍失败则保留原数字并说明。
+
 ## 标签规则
 
 标签定义见 README 第 21 行。先查星数与创建时间，再按下列判断，**没有明确依据就不加**。
@@ -112,6 +125,7 @@ bash scripts/github_info.sh pr OpenGithubs/weekly 377 370 368
 
 ```bash
 bash scripts/github_info.sh rank all|daily|weekly|monthly   # 期次 + 更新节奏 + 是否最新 + 前三
+bash scripts/github_info.sh count                          # 用户推荐项目列表总数 (N个)
 bash scripts/github_info.sh repo owner/name [...]           # stars、created_at、description
 bash scripts/github_info.sh pr owner/repo <pr_number> [...]  # created/merged(UTC+8)、作者、标题
 ```
@@ -128,6 +142,7 @@ bash scripts/github_info.sh pr owner/repo <pr_number> [...]  # created/merged(UT
 ## 收尾检查
 
 - 榜单表格日期已更新，日/周/月三行均为各自最新一期前三，描述为 8-10 字。
+- 第 15 行推荐列表数量与源文件标题的 (N个) 一致。
 - 更新节奏已遵守：日榜每天、周榜周一、月榜每月 1 号；未到更新日的榜未被强改。
 - 新增行按 PR 提交时间倒序，头像 URL、PR 链接与作者名一致。
 - 标签与星数/增速吻合，无依据的不加。

@@ -28,6 +28,9 @@ mode="${1:-}"
 shift || true
 
 case "$mode" in
+  issues)
+    python3 "$script_dir/list_issues.py" "$@"
+    ;;
   count)
     out="$(curl "${CURL_OPTS[@]}" "https://raw.githubusercontent.com/OpenGithubs/weekly/main/recommedlist-Readme.md")"
     if [ -z "$out" ]; then

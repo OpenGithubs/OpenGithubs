@@ -14,8 +14,8 @@
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [mitnc](https://github.com/the-shop/mitnc) 开源许可协议新规范 | [NoModem](https://github.com/jonathanmuller/NoModem) ESP32无模组4G上网 | [vodka](https://github.com/skuza-oss/vodka) Xbox游戏兼容层工具 |
-| 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [freefall](https://github.com/walidboulanouar/freefall) 语音操控电脑桌面代理 | [forma](https://github.com/wrong-nebula/forma) AI智能体无头Blender引擎 | [rattle](https://github.com/anthropics/rattle) 端到端可验证系统语言 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [mitnc](https://github.com/the-shop/mitnc) 开源许可协议新规范 | [NoModem](https://github.com/jonathanmuller/NoModem) ESP32无模组4G上网 | [vodka](https://github.com/skuza-oss/vodka) Xbox游戏兼容层工具 |
+| 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=4) | [freefall](https://github.com/walidboulanouar/freefall) 语音操控电脑桌面代理 | [forma](https://github.com/wrong-nebula/forma) AI智能体无头Blender引擎 | [rattle](https://github.com/anthropics/rattle) 端到端可验证系统语言 |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
 

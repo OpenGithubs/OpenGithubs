@@ -4,24 +4,24 @@
 
 | 类型 | 展示时间 | 日期速览 |
 |---|---|---|
-| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-20`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261220.md) [`12-19`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261219.md) [`12-18`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261218.md) [`12-17`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261217.md) [`12-16`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261216.md) [`12-15`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261215.md) [`12-14`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261214.md) |
+| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-21`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261221.md) [`12-20`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261220.md) [`12-19`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261219.md) [`12-18`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261218.md) [`12-17`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261217.md) [`12-16`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261216.md) [`12-15`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261215.md) |
 | 🗓 [Github周刊](https://github.com/OpenGithubs/github-weekly-rank) | 近 6 周 | [`12-21`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) [`12-14`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) [`12-07`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) [`11-30`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261130.md) [`11-24`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) [`11-16`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261116.md) |
 | 🗓 [Github月刊](https://github.com/OpenGithubs/github-monthly-rank) | 近 6 个月 | [`11月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/11.md) [`10月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/10.md) [`09月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/09.md) [`08月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/08.md) [`07月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/07.md) [`06月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/06.md) |
 
-> 二、**社区榜单数据**(更新于2026-12-21)
+> 二、**社区榜单数据**(更新于2026-12-22)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [rattle](https://github.com/anthropics/rattle) 端到端可验证系统语言 | [NoModem](https://github.com/jonathanmuller/NoModem) 无模组无卡实现4G上网 | [humanoit](https://github.com/azakhary/humanoit) 开源3D角色雕刻编辑器 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=3) | [mitnc](https://github.com/the-shop/mitnc) 开源许可协议新规范 | [NoModem](https://github.com/jonathanmuller/NoModem) ESP32无模组4G上网 | [vodka](https://github.com/skuza-oss/vodka) Xbox游戏兼容层工具 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=5) | [freefall](https://github.com/walidboulanouar/freefall) 语音操控电脑桌面代理 | [forma](https://github.com/wrong-nebula/forma) AI智能体无头Blender引擎 | [rattle](https://github.com/anthropics/rattle) 端到端可验证系统语言 |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
 
 > 三、**🫵推荐你的开源项目** 
 
-➡️ [用户推荐项目列表 (127个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
+➡️ [用户推荐项目列表 (137个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
@@ -33,6 +33,8 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-22 | <img src="https://github.com/BigTiger12688.png?size=24" width="24" height="24" alt="BigTiger12688" /> [BigTiger12688](https://github.com/BigTiger12688) ([#420](https://github.com/OpenGithubs/weekly/pull/420)) | Windows外设电量托盘 | [BatteryHub](https://github.com/BigTiger12688/BatteryHub) ✨ | 在Windows托盘集中显示蓝牙与2.4G外设电量，可分行查看并设低电量提醒。 |
+| 2026-12-21 | <img src="https://github.com/anclav-dev.png?size=24" width="24" height="24" alt="anclav-dev" /> [anclav-dev](https://github.com/anclav-dev) ([#411](https://github.com/OpenGithubs/weekly/pull/411)) | AI编程代理隔离沙箱 | [anclav](https://github.com/anclav-dev/anclav) ✨ | 用独立Debian microVM隔离运行Claude Code等代理，每环境独享网络出口。 |
 | 2026-12-21 | <img src="https://github.com/arctan303.png?size=24" width="24" height="24" alt="arctan303" /> [arctan303](https://github.com/arctan303) ([#406](https://github.com/OpenGithubs/weekly/pull/406)) | 零运维私人流媒体音乐站 | [FlareTune](https://github.com/arctan303/FlareTune) ✨ | 基于Cloudflare Workers与R2一键部署，Web与安卓双端听歌，免VPS运维。 |
 | 2026-12-20 | <img src="https://github.com/HuChengSheng.png?size=24" width="24" height="24" alt="HuChengSheng" /> [HuChengSheng](https://github.com/HuChengSheng) ([#400](https://github.com/OpenGithubs/weekly/pull/400)) | Rust高性能内网穿透工具 | [rfrp](https://github.com/HuChengSheng/rfrp) ✨ | 兼容frp可混合部署，原生模式吞吐比frp高50.6%。 |
 | 2026-12-19 | <img src="https://github.com/hsd221.png?size=24" width="24" height="24" alt="hsd221" /> [hsd221](https://github.com/hsd221) ([#393](https://github.com/OpenGithubs/weekly/pull/393)) | 安卓手机MCP桥接工具 | [android-phone-bridge](https://github.com/hsd221/android-phone-bridge) ✨ | 自托管免Root的MCP桥接，让AI Agent经蜂窝网直接操作Android手机。 |

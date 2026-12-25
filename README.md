@@ -4,24 +4,24 @@
 
 | 类型 | 展示时间 | 日期速览 |
 |---|---|---|
-| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-23`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261223.md) [`12-22`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261222.md) [`12-21`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261221.md) [`12-20`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261220.md) [`12-19`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261219.md) [`12-18`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261218.md) [`12-17`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261217.md) |
+| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-24`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261224.md) [`12-23`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261223.md) [`12-22`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261222.md) [`12-21`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261221.md) [`12-20`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261220.md) [`12-19`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261219.md) [`12-18`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261218.md) |
 | 🗓 [Github周刊](https://github.com/OpenGithubs/github-weekly-rank) | 近 6 周 | [`12-21`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) [`12-14`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) [`12-07`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) [`11-30`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261130.md) [`11-24`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) [`11-16`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261116.md) |
 | 🗓 [Github月刊](https://github.com/OpenGithubs/github-monthly-rank) | 近 6 个月 | [`11月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/11.md) [`10月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/10.md) [`09月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/09.md) [`08月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/08.md) [`07月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/07.md) [`06月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/06.md) |
 
-> 二、**社区榜单数据**(更新于2026-12-24)
+> 二、**社区榜单数据**(更新于2026-12-25)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [blood](https://github.com/anomalyco/blood) 安全型系统编程语言 | [NoModem](https://github.com/jonathanmuller/NoModem) ESP32无模组4G上网 | [zword](https://github.com/sai2fast/zword) AI智能体逆向工程引擎 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [blood](https://github.com/anomalyco/blood) 安全型系统编程语言 | [NoModem](https://github.com/jonathanmuller/NoModem) ESP32无模组4G上网 | [GestaltX](https://github.com/huami1314/GestaltX) iOS系统参数编辑工具 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=4) | [freefall](https://github.com/walidboulanouar/freefall) 语音操控电脑桌面代理 | [forma](https://github.com/wrong-nebula/forma) AI智能体无头Blender引擎 | [rattle](https://github.com/anthropics/rattle) 端到端可验证系统语言 |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
 
 > 三、**🫵推荐你的开源项目** 
 
-➡️ [用户推荐项目列表 (154个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
+➡️ [用户推荐项目列表 (170个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
@@ -33,6 +33,9 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-25 | <img src="https://github.com/ProfessorEngineergit.png?size=24" width="24" height="24" alt="ProfessorEngineergit" /> [ProfessorEngineergit](https://github.com/ProfessorEngineergit) ([#464](https://github.com/OpenGithubs/weekly/pull/464)) | 开源GitHub安卓客户端 | [Tentako](https://github.com/ProfessorEngineergit/tentako) ✨ | 替代官方App的安卓客户端，收件箱、代码审查与Actions实时跟踪。 |
+| 2026-12-24 | <img src="https://github.com/FibAlgo.png?size=24" width="24" height="24" alt="FibAlgo" /> [FibAlgo](https://github.com/FibAlgo) ([#450](https://github.com/OpenGithubs/weekly/pull/450)) | 技术指标抛硬币检验 | [technical-analysis-vs-coin-flip](https://github.com/FibAlgo/technical-analysis-vs-coin-flip) ✨ | 用1974年汇率检验RSI、MACD是否比抛硬币更准，规则可自行替换。 |
+| 2026-12-24 | <img src="https://github.com/Yvsleyen00941.png?size=24" width="24" height="24" alt="Yvsleyen00941" /> [Yvsleyen00941](https://github.com/Yvsleyen00941) ([#446](https://github.com/OpenGithubs/weekly/pull/446)) | 烟花写名字跨年祝福 | [Fireworks Wish](https://github.com/Yvsleyen00941/fireworks-wish) ✨ | 输入名字即用烟花在夜空写出，把链接发对方即可点亮并一键回赠。 |
 | 2026-12-23 | <img src="https://github.com/johnxie.png?size=24" width="24" height="24" alt="johnxie" /> [johnxie](https://github.com/johnxie) ([#439](https://github.com/OpenGithubs/weekly/pull/439)) | AI客户端接入MCP命令行 | [Taskade CLI](https://github.com/taskade/cli) ✨ | 一条命令把Claude Code、Codex等客户端接到Taskade托管的MCP服务器。 |
 | 2026-12-23 | <img src="https://github.com/asmodeliy.png?size=24" width="24" height="24" alt="asmodeliy" /> [asmodeliy](https://github.com/asmodeliy) ([#438](https://github.com/OpenGithubs/weekly/pull/438)) | 吉他效果器按段落切音色 | [PedalCue](https://github.com/asmodeliy/pedalcue) ✨ | 顽声GP-5效果器的安卓控制端，按前奏独奏等段落直接跳到预设。 |
 | 2026-12-23 | <img src="https://github.com/kongxiaoan.png?size=24" width="24" height="24" alt="kongxiaoan" /> [kongxiaoan](https://github.com/kongxiaoan) ([#435](https://github.com/OpenGithubs/weekly/pull/435)) | 跨端统一架构AI编码工具 | [kdev](https://github.com/kongxiaoan/kdev) ✨ | 让AI按同一套分层架构写Android、iOS、Flutter与RN，跨端好review。 |

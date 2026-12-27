@@ -4,24 +4,24 @@
 
 | 类型 | 展示时间 | 日期速览 |
 |---|---|---|
-| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-25`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261225.md) [`12-24`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261224.md) [`12-23`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261223.md) [`12-22`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261222.md) [`12-21`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261221.md) [`12-20`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261220.md) [`12-19`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261219.md) |
+| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-26`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261226.md) [`12-25`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261225.md) [`12-24`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261224.md) [`12-23`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261223.md) [`12-22`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261222.md) [`12-21`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261221.md) [`12-20`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261220.md) |
 | 🗓 [Github周刊](https://github.com/OpenGithubs/github-weekly-rank) | 近 6 周 | [`12-21`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) [`12-14`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) [`12-07`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) [`11-30`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261130.md) [`11-24`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) [`11-16`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261116.md) |
 | 🗓 [Github月刊](https://github.com/OpenGithubs/github-monthly-rank) | 近 6 个月 | [`11月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/11.md) [`10月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/10.md) [`09月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/09.md) [`08月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/08.md) [`07月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/07.md) [`06月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/06.md) |
 
-> 二、**社区榜单数据**(更新于2026-12-26)
+> 二、**社区榜单数据**(更新于2026-12-27)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [opensky](https://github.com/saadkamal/opensky) AI桌面语音控制代理 | [open-ui](https://github.com/21ar/open-ui) 开源Swift界面工具 | [bob](https://github.com/Bndrwe/bob) 轻量AI代理3D渲染 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [smooth](https://github.com/fursonek/smooth) Win11开始菜单替代面板 | [blood](https://github.com/anomalyco/blood) 极速构建通用语言 | [everything](https://github.com/HeyPuter/everything) 重写开源世界软件 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=4) | [freefall](https://github.com/walidboulanouar/freefall) 语音操控电脑桌面代理 | [forma](https://github.com/wrong-nebula/forma) AI智能体无头Blender引擎 | [rattle](https://github.com/anthropics/rattle) 端到端可验证系统语言 |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
 
 > 三、**🫵推荐你的开源项目** 
 
-➡️ [用户推荐项目列表 (180个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
+➡️ [用户推荐项目列表 (191个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
@@ -33,6 +33,11 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-26 | <img src="https://github.com/yygmind.png?size=24" width="24" height="24" alt="yygmind" /> [yygmind](https://github.com/yygmind) ([#493](https://github.com/OpenGithubs/weekly/pull/493)) | 视频运镜对照检查工具 | [aigc-ultra-video-prompts](https://github.com/yygmind/aigc-ultra-video-prompts) ✨ | 整理33组同首帧样片，生成前检查镜头计划并对照不同模型版本。 |
+| 2026-12-26 | <img src="https://github.com/stevengongqwe-code.png?size=24" width="24" height="24" alt="stevengongqwe-code" /> [stevengongqwe-code](https://github.com/stevengongqwe-code) ([#490](https://github.com/OpenGithubs/weekly/pull/490)) | 大学生免费工具箱 | [NOVIP](https://github.com/stevengongqwe-code/novip-open) ✨ | 约100个学生常用工具免登录无水印，文件在浏览器本地处理不上传。 |
+| 2026-12-26 | <img src="https://github.com/itsfutsy.png?size=24" width="24" height="24" alt="itsfutsy" /> [itsfutsy](https://github.com/itsfutsy) ([#485](https://github.com/OpenGithubs/weekly/pull/485)) | 对话培养AI员工桌面应用 | [OmegaStar](https://github.com/itsfutsy/OmegaStar) ✨ | 描述想招的员工，对话教它做事，复用你已登录的Claude Code。 |
+| 2026-12-26 | <img src="https://github.com/shengtenghou4-star.png?size=24" width="24" height="24" alt="shengtenghou4-star" /> [shengtenghou4-star](https://github.com/shengtenghou4-star) ([#484](https://github.com/OpenGithubs/weekly/pull/484)) | 像素沙盒水流试验 | [Matter Workshop](https://github.com/shengtenghou4-star/matter-workshop) ✨ | 浏览器里挖水渠观察水流改道，86种材料试验水热电相互作用。 |
+| 2026-12-26 | <img src="https://github.com/Leonezz.png?size=24" width="24" height="24" alt="Leonezz" /> [Leonezz](https://github.com/Leonezz) ([#483](https://github.com/OpenGithubs/weekly/pull/483)) | MacBook刘海查看Token用量 | [Token Island](https://github.com/Leonezz/token-island) ✨ | 从本机读取Claude Code与Codex用量，按项目和模型展示消耗。 |
 | 2026-12-26 | <img src="https://github.com/abdumutalipabay0.png?size=24" width="24" height="24" alt="abdumutalipabay0" /> [abdumutalipabay0](https://github.com/abdumutalipabay0) ([#479](https://github.com/OpenGithubs/weekly/pull/479)) | 机器人仿真学走路技能 | [itwalks](https://github.com/abdumutalipabay0/itwalks) ✨ | 编程智能体画机身，MuJoCo里搜步态并输出Arduino、ESP32程序。 |
 | 2026-12-25 | <img src="https://github.com/wxkingstar.png?size=24" width="24" height="24" alt="wxkingstar" /> [wxkingstar](https://github.com/wxkingstar) ([#468](https://github.com/OpenGithubs/weekly/pull/468)) | 群里共用AI员工平台 | [CoreMan](https://github.com/wxkingstar/CoreMan) ✨ | 把Claude Code、Codex接进飞书和企业微信，按提问人身份鉴权派活。 |
 | 2026-12-25 | <img src="https://github.com/designfuchen.png?size=24" width="24" height="24" alt="designfuchen" /> [designfuchen](https://github.com/designfuchen) ([#466](https://github.com/OpenGithubs/weekly/pull/466)) | 插画英语词库记忆工具 | [Word Atlas](https://github.com/designfuchen/word-atlas) 🔥 | 7298词一词一画加FSRS-6间隔重复，网页免注册、iOS全离线。 |

@@ -4,24 +4,24 @@
 
 | 类型 | 展示时间 | 日期速览 |
 |---|---|---|
-| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-27`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261227.md) [`12-26`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261226.md) [`12-25`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261225.md) [`12-24`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261224.md) [`12-23`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261223.md) [`12-22`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261222.md) [`12-21`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261221.md) |
+| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-28`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261228.md) [`12-27`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261227.md) [`12-26`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261226.md) [`12-25`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261225.md) [`12-24`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261224.md) [`12-23`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261223.md) [`12-22`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261222.md) |
 | 🗓 [Github周刊](https://github.com/OpenGithubs/github-weekly-rank) | 近 6 周 | [`12-28`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261228.md) [`12-21`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) [`12-14`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) [`12-07`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) [`11-30`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261130.md) [`11-24`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) |
 | 🗓 [Github月刊](https://github.com/OpenGithubs/github-monthly-rank) | 近 6 个月 | [`11月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/11.md) [`10月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/10.md) [`09月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/09.md) [`08月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/08.md) [`07月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/07.md) [`06月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/06.md) |
 
-> 二、**社区榜单数据**(更新于2026-12-28)
+> 二、**社区榜单数据**(更新于2026-12-29)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [smooth](https://github.com/fursonek/smooth) Win11开始菜单替代面板 | [blood](https://github.com/anomalyco/blood) 极速构建通用语言 | [everything](https://github.com/HeyPuter/everything) 重写开源世界软件 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [blood](https://github.com/anomalyco/blood) 极速构建通用语言 | [smooth](https://github.com/fursonek/smooth) Win11开始菜单替代面板 | [everything](https://github.com/HeyPuter/everything) 重写开源世界软件 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=4) | [rattle](https://github.com/anthropics/rattle) Rattle开发工具组件 | [mitnc](https://github.com/the-shop/mitnc) MITNC开源许可协议 | [NoModem](https://github.com/jonathanmuller/NoModem) ESP32软件定义LTE |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
 
 
 > 三、**🫵推荐你的开源项目**: [**PR参与**](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
 
-➡️ [用户推荐项目列表 (204个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
+➡️ [用户推荐项目列表 (222个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
@@ -33,6 +33,10 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-28 | <img src="https://github.com/ardour11121231.png?size=24" width="24" height="24" alt="ardour11121231" /> [ardour11121231](https://github.com/ardour11121231) ([#530](https://github.com/OpenGithubs/weekly/pull/530)) | 中文Telegram频道精选清单 | [awesome-telegram-channels](https://github.com/ardour11121231/awesome-telegram-channels) ✨ | 16个主题246个干净中文频道，每日自动保活剔除失效。 |
+| 2026-12-28 | <img src="https://github.com/51909058-cpu.png?size=24" width="24" height="24" alt="51909058-cpu" /> [51909058-cpu](https://github.com/51909058-cpu) ([#529](https://github.com/OpenGithubs/weekly/pull/529)) | 桌宠小屋显示AI编程状态 | [ai-state-dock](https://github.com/51909058-cpu/ai-state-dock) ✨ | 2.5D小屋展示Codex、Claude Code等待确认状态，可投ESP32触屏。 |
+| 2026-12-28 | <img src="https://github.com/L-Chris.png?size=24" width="24" height="24" alt="L-Chris" /> [L-Chris](https://github.com/L-Chris) ([#517](https://github.com/OpenGithubs/weekly/pull/517)) | 逐块精读跨平台电子书 | [Torto](https://github.com/TortoTech/torto) 👍 | Rust编写，按段落插图表格逐块推进，原位查看脚注。 |
+| 2026-12-28 | <img src="https://github.com/kuaifan.png?size=24" width="24" height="24" alt="kuaifan" /> [kuaifan](https://github.com/kuaifan) ([#513](https://github.com/OpenGithubs/weekly/pull/513)) | Docker私有化团队协作工作台 | [DooTask](https://github.com/kuaifan/dootask) 🔥 | 看板甘特图加密聊天协同文档，一键Docker部署。 |
 | 2026-12-28 | <img src="https://github.com/Yvsleyen00941.png?size=24" width="24" height="24" alt="Yvsleyen00941" /> [Yvsleyen00941](https://github.com/Yvsleyen00941) ([#508](https://github.com/OpenGithubs/weekly/pull/508)) | Mac触控板边缘音量亮度滑块 | [Selkie](https://github.com/Yvsleyen00941/Selkie) ✨ | 按住右⌘从边缘滑动调音量亮度，原生Swift免权限不联网。 |
 | 2026-12-27 | <img src="https://github.com/mirabase.png?size=24" width="24" height="24" alt="mirabase" /> [mirabase](https://github.com/mirabase) ([#500](https://github.com/OpenGithubs/weekly/pull/500)) | AI Agent共用文件记忆服务 | [Mirabase](https://github.com/mirabase/mirabase) 🔥 | 文件每版本存档，按token预算返回带引用的上下文。 |
 | 2026-12-27 | <img src="https://github.com/alpbahadur.png?size=24" width="24" height="24" alt="alpbahadur" /> [alpbahadur](https://github.com/alpbahadur) ([#499](https://github.com/OpenGithubs/weekly/pull/499)) | 画布管理多个AI编程Agent | [49 Agents IDE](https://github.com/49-Agents/49-IDE) 🔥 | 把多个tmux终端摆上无限画布，多机接入一次输入同步发送。 |

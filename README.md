@@ -21,7 +21,7 @@
 
 > 三、**🫵推荐你的开源项目**: [**PR参与**](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
 
-➡️ [用户推荐项目列表 (234个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
+➡️ [用户推荐项目列表 (245个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
@@ -34,6 +34,9 @@
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
 | 2026-12-30 | <img src="https://github.com/pascalandr.png?size=24" width="24" height="24" alt="pascalandr" /> [pascalandr](https://github.com/pascalandr) ([#565](https://github.com/OpenGithubs/weekly/pull/565)) | Rust原生多代理工作区 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) 👍 | 基于Rust与Rune的OpenCode V2多代理工作区，支持Git worktree隔离与手机远程审批。 |
+| 2026-12-29 | <img src="https://github.com/gnawbit.png?size=24" width="24" height="24" alt="gnawbit" /> [gnawbit](https://github.com/gnawbit) ([#559](https://github.com/OpenGithubs/weekly/pull/559)) | 网页改版后重拍README动图 | [TabRetake](https://github.com/gnawbit/tabretake) 👍 | 把网页操作存成可编辑的JSON步骤，改版后重跑录下新版界面，本地导出README动图。 |
+| 2026-12-29 | <img src="https://github.com/stepn1k.png?size=24" width="24" height="24" alt="stepn1k" /> [stepn1k](https://github.com/stepn1k) ([#555](https://github.com/OpenGithubs/weekly/pull/555)) | 菜单栏图标收进水豚面板 | [CapyBar](https://github.com/stepn1k/CapyBar) 👍 | macOS 27 菜单栏管理工具，把不常用图标收进水豚面板，给被刘海挡住的图标腾位置。 |
+| 2026-12-29 | <img src="https://github.com/a3152557994-ship-it.png?size=24" width="24" height="24" alt="a3152557994-ship-it" /> [a3152557994-ship-it](https://github.com/a3152557994-ship-it) ([#554](https://github.com/OpenGithubs/weekly/pull/554)) | 剪片后对齐双语字幕 | [CutWord](https://github.com/wang-builds/cutword) ✨ | 浏览器本地把校对好的双语字幕对回剪好的视频，跨剪口的句子逐条确认后导出。 |
 | 2026-12-29 | <img src="https://github.com/seeeeeeong.png?size=24" width="24" height="24" alt="seeeeeeong" /> [seeeeeeong](https://github.com/seeeeeeong) ([#540](https://github.com/OpenGithubs/weekly/pull/540)) | 安卓手机变Mac副屏 | [Tender](https://github.com/seeeeeeong/tender) ✨ | 在Mac上创建虚拟显示器投到安卓手机，支持触控与加密直连。 |
 | 2026-12-29 | <img src="https://github.com/i-need-token.png?size=24" width="24" height="24" alt="i-need-token" /> [i-need-token](https://github.com/i-need-token) ([#536](https://github.com/OpenGithubs/weekly/pull/536)) | 多编程Agent并排运行工具 | [Orchbee](https://github.com/i-need-token/orchbee) ✨ | 把30多种命令行编程Agent放进一个窗口，标出正在等待回答的那个。 |
 | 2026-12-28 | <img src="https://github.com/ardour11121231.png?size=24" width="24" height="24" alt="ardour11121231" /> [ardour11121231](https://github.com/ardour11121231) ([#530](https://github.com/OpenGithubs/weekly/pull/530)) | 中文Telegram频道精选清单 | [awesome-telegram-channels](https://github.com/ardour11121231/awesome-telegram-channels) ✨ | 16个主题246个干净中文频道，每日自动保活剔除失效。 |

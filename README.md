@@ -4,24 +4,24 @@
 
 | 类型 | 展示时间 | 日期速览 |
 |---|---|---|
-| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-29`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261229.md) [`12-28`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261228.md) [`12-27`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261227.md) [`12-26`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261226.md) [`12-25`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261225.md) [`12-24`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261224.md) [`12-23`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261223.md) |
+| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-30`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261230.md) [`12-29`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261229.md) [`12-28`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261228.md) [`12-27`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261227.md) [`12-26`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261226.md) [`12-25`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261225.md) [`12-24`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261224.md) |
 | 🗓 [Github周刊](https://github.com/OpenGithubs/github-weekly-rank) | 近 6 周 | [`12-28`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261228.md) [`12-21`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) [`12-14`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) [`12-07`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) [`11-30`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261130.md) [`11-24`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) |
 | 🗓 [Github月刊](https://github.com/OpenGithubs/github-monthly-rank) | 近 6 个月 | [`11月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/11.md) [`10月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/10.md) [`09月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/09.md) [`08月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/08.md) [`07月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/07.md) [`06月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/06.md) |
 
-> 二、**社区榜单数据**(更新于2026-12-30)
+> 二、**社区榜单数据**(更新于2026-12-31)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [smooth](https://github.com/fursonek/smooth) Win11桌面美化工具 | [everything](https://github.com/HeyPuter/everything) 开源软件从零重造项目 | [bloodshot](https://github.com/anomalyco/bloodshot) 代码优先影视创作工具 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [everything](https://github.com/HeyPuter/everything) 开源软件从零重造项目 | [tinydroid](https://github.com/zhinea/tinydroid) 50MB内存运行安卓模拟器 | [smooth](https://github.com/fursonek/smooth) Win11桌面美化工具 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=4) | [rattle](https://github.com/anthropics/rattle) Rattle开发工具组件 | [mitnc](https://github.com/the-shop/mitnc) MITNC开源许可协议 | [NoModem](https://github.com/jonathanmuller/NoModem) ESP32软件定义LTE |
-| 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) 手机端AI控制电脑 | [artcraft](https://github.com/storytold/artcraft) 艺术创作综合引擎 | [anatomy](https://github.com/wheresryan22/anatomy) 技术构思机械可视化 |
+| 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [freefall](https://github.com/walidboulanouar/freefall) macOS语音屏幕桌面代理 | [forma](https://github.com/wrong-nebula/forma) 面向AI智能体的无头Blender | [rattle](https://github.com/anthropics/rattle) Rattle开发工具组件 |
 
 
 > 三、**🫵推荐你的开源项目**: [**PR参与**](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
 
-➡️ [用户推荐项目列表 (245个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
+➡️ [用户推荐项目列表 (259个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
@@ -33,6 +33,8 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-30 | <img src="https://github.com/moonsunkim.png?size=24" width="24" height="24" alt="moonsunkim" /> [moonsunkim](https://github.com/moonsunkim) ([#573](https://github.com/OpenGithubs/weekly/pull/573)) | 面向AI编程代理的3D游戏引擎 | [Reify](https://github.com/reify-engine/reify) ✨ | 纯C++23确定性3D游戏引擎，提供CLI与MCP工具，专为AI编程代理打造。 |
+| 2026-12-30 | <img src="https://github.com/Yudaotor.png?size=24" width="24" height="24" alt="Yudaotor" /> [Yudaotor](https://github.com/Yudaotor) ([#568](https://github.com/OpenGithubs/weekly/pull/568)) | Mac桌面歌词支持30款播放器 | [Lyrimuse](https://github.com/Yudaotor/lyrimuse) 👍 | Mac桌面歌词软件，支持QQ音乐、网易云音乐、Spotify等30款播放器。 |
 | 2026-12-30 | <img src="https://github.com/pascalandr.png?size=24" width="24" height="24" alt="pascalandr" /> [pascalandr](https://github.com/pascalandr) ([#565](https://github.com/OpenGithubs/weekly/pull/565)) | Rust原生多代理工作区 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) 👍 | 基于Rust与Rune的OpenCode V2多代理工作区，支持Git worktree隔离与手机远程审批。 |
 | 2026-12-29 | <img src="https://github.com/gnawbit.png?size=24" width="24" height="24" alt="gnawbit" /> [gnawbit](https://github.com/gnawbit) ([#559](https://github.com/OpenGithubs/weekly/pull/559)) | 网页改版后重拍README动图 | [TabRetake](https://github.com/gnawbit/tabretake) 👍 | 把网页操作存成可编辑的JSON步骤，改版后重跑录下新版界面，本地导出README动图。 |
 | 2026-12-29 | <img src="https://github.com/stepn1k.png?size=24" width="24" height="24" alt="stepn1k" /> [stepn1k](https://github.com/stepn1k) ([#555](https://github.com/OpenGithubs/weekly/pull/555)) | 菜单栏图标收进水豚面板 | [CapyBar](https://github.com/stepn1k/CapyBar) 👍 | macOS 27 菜单栏管理工具，把不常用图标收进水豚面板，给被刘海挡住的图标腾位置。 |

@@ -26,7 +26,7 @@
 
 > 三、**🫵推荐你的开源项目**: [**PR参与**](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
 
-➡️ [用户推荐项目列表 (270个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
+➡️ [用户推荐项目列表 (277个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
@@ -38,6 +38,8 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2027-01-01 | <img src="https://github.com/Rydersel.png?size=24" width="24" height="24" alt="Rydersel" /> [Rydersel](https://github.com/Rydersel) ([#601](https://github.com/OpenGithubs/weekly/pull/601)) | 动态调暗高亮静止区域防烧屏 | [Candela](https://github.com/Rydersel/Candela) ✨ | 免费开源的macOS显示器管理工具，把屏幕分成240区动态调暗高亮静止区域，降低OLED烧屏风险。 |
+| 2027-01-01 | <img src="https://github.com/luozong206-beep.png?size=24" width="24" height="24" alt="luozong206-beep" /> [luozong206-beep](https://github.com/luozong206-beep) ([#596](https://github.com/OpenGithubs/weekly/pull/596)) | 全离线高考物理复习与A4出卷 | [物理工作台](https://github.com/luozong206-beep/gaokao-physics-workbench) ✨ | 零后端、零广告、全离线的高中物理原生Android复习工作台，附带免下载浏览器双栏A4出卷器。 |
 | 2026-12-31 | <img src="https://github.com/Yvsleyen00941.png?size=24" width="24" height="24" alt="Yvsleyen00941" /> [Yvsleyen00941](https://github.com/Yvsleyen00941) ([#595](https://github.com/OpenGithubs/weekly/pull/595)) | 发烫应用窗口亮起提醒光 | [Ember](https://github.com/Yvsleyen00941/Ember) ✨ | 哪个应用让电脑发烫或占满内存，就在其窗口底部亮起一道短暂的光并说明是谁，Mac与Windows双端原生、不联网。 |
 | 2026-12-30 | <img src="https://github.com/moonsunkim.png?size=24" width="24" height="24" alt="moonsunkim" /> [moonsunkim](https://github.com/moonsunkim) ([#573](https://github.com/OpenGithubs/weekly/pull/573)) | 面向AI编程代理的3D游戏引擎 | [Reify](https://github.com/reify-engine/reify) ✨ | 纯C++23确定性3D游戏引擎，提供CLI与MCP工具，专为AI编程代理打造。 |
 | 2026-12-30 | <img src="https://github.com/Yudaotor.png?size=24" width="24" height="24" alt="Yudaotor" /> [Yudaotor](https://github.com/Yudaotor) ([#568](https://github.com/OpenGithubs/weekly/pull/568)) | Mac桌面歌词支持30款播放器 | [Lyrimuse](https://github.com/Yudaotor/lyrimuse) 👍 | Mac桌面歌词软件，支持QQ音乐、网易云音乐、Spotify等30款播放器。 |

@@ -8,11 +8,11 @@
 
 | 类型 | 展示时间 | 日期速览 |
 |---|---|---|
-| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-30`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261230.md) [`12-29`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261229.md) [`12-28`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261228.md) [`12-27`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261227.md) [`12-26`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261226.md) [`12-25`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261225.md) [`12-24`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261224.md) |
+| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-31`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261231.md) [`12-30`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261230.md) [`12-29`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261229.md) [`12-28`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261228.md) [`12-27`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261227.md) [`12-26`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261226.md) [`12-25`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261225.md) |
 | 🗓 [Github周刊](https://github.com/OpenGithubs/github-weekly-rank) | 近 6 周 | [`12-28`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261228.md) [`12-21`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) [`12-14`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) [`12-07`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) [`11-30`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261130.md) [`11-24`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) |
-| 🗓 [Github月刊](https://github.com/OpenGithubs/github-monthly-rank) | 近 6 个月 | [`11月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/11.md) [`10月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/10.md) [`09月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/09.md) [`08月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/08.md) [`07月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/07.md) [`06月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/06.md) |
+| 🗓 [Github月刊](https://github.com/OpenGithubs/github-monthly-rank) | 近 6 个月 | [`12月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/12.md) [`11月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/11.md) [`10月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/10.md) [`09月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/09.md) [`08月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/08.md) [`07月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/07.md) |
 
-> 二、**社区榜单数据**(更新于2026-12-31)
+> 二、**社区榜单数据**(更新于2027-01-01)
 
 ➡️ [**社区Github**](https://github.com/discoverhubgroup) : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
@@ -25,7 +25,7 @@
 
 > 三、**🫵推荐你的开源项目**: [**PR参与**](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
 
-➡️ [用户推荐项目列表 (259个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
+➡️ [用户推荐项目列表 (270个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
@@ -37,6 +37,7 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-31 | <img src="https://github.com/Yvsleyen00941.png?size=24" width="24" height="24" alt="Yvsleyen00941" /> [Yvsleyen00941](https://github.com/Yvsleyen00941) ([#595](https://github.com/OpenGithubs/weekly/pull/595)) | 发烫应用窗口亮起提醒光 | [Ember](https://github.com/Yvsleyen00941/Ember) ✨ | 哪个应用让电脑发烫或占满内存，就在其窗口底部亮起一道短暂的光并说明是谁，Mac与Windows双端原生、不联网。 |
 | 2026-12-30 | <img src="https://github.com/moonsunkim.png?size=24" width="24" height="24" alt="moonsunkim" /> [moonsunkim](https://github.com/moonsunkim) ([#573](https://github.com/OpenGithubs/weekly/pull/573)) | 面向AI编程代理的3D游戏引擎 | [Reify](https://github.com/reify-engine/reify) ✨ | 纯C++23确定性3D游戏引擎，提供CLI与MCP工具，专为AI编程代理打造。 |
 | 2026-12-30 | <img src="https://github.com/Yudaotor.png?size=24" width="24" height="24" alt="Yudaotor" /> [Yudaotor](https://github.com/Yudaotor) ([#568](https://github.com/OpenGithubs/weekly/pull/568)) | Mac桌面歌词支持30款播放器 | [Lyrimuse](https://github.com/Yudaotor/lyrimuse) 👍 | Mac桌面歌词软件，支持QQ音乐、网易云音乐、Spotify等30款播放器。 |
 | 2026-12-30 | <img src="https://github.com/pascalandr.png?size=24" width="24" height="24" alt="pascalandr" /> [pascalandr](https://github.com/pascalandr) ([#565](https://github.com/OpenGithubs/weekly/pull/565)) | Rust原生多代理工作区 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) 👍 | 基于Rust与Rune的OpenCode V2多代理工作区，支持Git worktree隔离与手机远程审批。 |
@@ -91,10 +92,6 @@
 | 2026-12-02 | <img src="https://github.com/yvonneyx.png?size=24" width="24" height="24" alt="yvonneyx" /> [yvonneyx](https://github.com/yvonneyx) ([#260](https://github.com/OpenGithubs/weekly/pull/260)) | AI原生数据分析可视化框架 | [AVA](https://github.com/antvis/AVA) ✨ | AntV 开源的数据分析与可视化框架，支持应用和 AI Agent 接入数据、执行分析并生成图表。 |
 | 2026-12-02 | <img src="https://github.com/LingyiChen-AI.png?size=24" width="24" height="24" alt="LingyiChen-AI" /> [LingyiChen-AI](https://github.com/LingyiChen-AI) ([#256](https://github.com/OpenGithubs/weekly/pull/256)) | AI简历模拟面试平台 | [JadeAI](https://github.com/LingyiChen-AI/JadeAI) ⭐ | 开源 AI 简历编辑与模拟面试平台，提供简历模板、JD 匹配与 ATS 评分，支持 Docker 部署和本地桌面版。 |
 | 2026-12-02 | <img src="https://github.com/wybaby168.png?size=24" width="24" height="24" alt="wybaby168" /> [wybaby168](https://github.com/wybaby168) ([#254](https://github.com/OpenGithubs/weekly/pull/254)) | 浏览器文件预览组件 | [File Viewer](https://github.com/flyfish-dev/file-viewer) 👍 | 企业与私有化环境中的纯前端文件预览组件，支持 Office、PDF、CAD 等格式。 |
-| 2026-12-01 | <img src="https://github.com/magnus-minor.png?size=24" width="24" height="24" alt="magnus-minor" /> [magnus-minor](https://github.com/magnus-minor) ([#242](https://github.com/OpenGithubs/weekly/pull/242)) | 多模型API配置切换工具 | [Folkbench Switch](https://github.com/Folkbench/folkbench) 🔥 | 开源桌面客户端，用于管理多家 API 服务配置，并将配置应用到 Claude Code、Codex、Gemini CLI 等工具。 |
-| 2026-12-01 | <img src="https://github.com/Simon-He95.png?size=24" width="24" height="24" alt="Simon-He95" /> [Simon-He95](https://github.com/Simon-He95) ([#250](https://github.com/OpenGithubs/weekly/pull/250)) | 流式Markdown渲染器 | [Markstream](https://github.com/Simon-He95/markstream-vue) 👍 | 面向 AI 对话和长回复，支持未闭合语法与增量 Markdown 内容实时渲染。 |
-| 2026-12-01 | <img src="https://github.com/kochetkov-ma.png?size=24" width="24" height="24" alt="kochetkov-ma" /> [kochetkov-ma](https://github.com/kochetkov-ma) ([#246](https://github.com/OpenGithubs/weekly/pull/246)) | AI网页一键发布工具 | [brewpage-openapi](https://github.com/kochetkov-ma/brewpage-openapi) 👍 | 提供 BrewPage 发布 API 的 OpenAPI 规范和 MCP 服务器，让 AI Agent 发布网页、文件或 JSON 并获取分享链接。 |
-| 2026-12-01 | <img src="https://github.com/jiji262.png?size=24" width="24" height="24" alt="jiji262" /> [jiji262](https://github.com/jiji262) ([#239](https://github.com/OpenGithubs/weekly/pull/239)) | 抖音智能体下载工具 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) 🔥⭐ | 为 AI Agent 与命令行提供抖音热榜、搜索、直播录制、转写及批量下载能力。 |
 
 
 > 四、**社区推荐**

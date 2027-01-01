@@ -1,9 +1,9 @@
-<img width="1388" height="692" alt="image" src="https://github.com/user-attachments/assets/b2a1cf49-1140-468f-9b80-902b00554adf" />
+  <img width="1388" height="373" alt="image" src="https://github.com/user-attachments/assets/4222541f-a9ea-4272-8f2c-8edf1b48ce5a" />
 
 
-[**OpenGithub社区**](https://opengithub.cn/): 连接用户和开源的社区,提供Github[榜单趋势](https://opengithub.cn/#rank)、开源[用户自荐](https://opengithub.cn/community/repos)、[热门作者](https://opengithub.cn/community/contributors)推荐 以及数据分析,让每一个开源项目被发现、被看见.
+[**OpenGithub社区**](https://opengithub.cn/): 连接用户和开源的社区,提供Github[榜单趋势](https://opengithub.cn/#rank)、开源[用户自荐](https://opengithub.cn/community/repos) 以及数据分析服务,让每一个开源项目被发现、被看见.
 
-[**DiscoverHub社区**](https://discoverhub.cn): 帮助推广产品和开源项目的社区！现已收录2000+产品项目，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入社区🎉。
+[**DiscoverHub社区**](https://discoverhub.cn): 发现更多产品和开源项目的社区！现已收录2000+产品项目，可按[产品分类](https://discoverhub.cn/category/all), [Github榜单](https://discoverhub.cn/trend/github/rank) 快速筛选，社区也支持产品互动、查看趋势📊、产品聚合、相关推荐等, 期待您的加入🎉。
 
 > 一、 **Github 开源趋势速览**：
 

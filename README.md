@@ -1,4 +1,5 @@
-<img width="2750" height="722" alt="image" src="https://github.com/user-attachments/assets/a4044846-bac1-441f-83f8-d178718f2d71" />
+<img width="1395" height="760" alt="image" src="https://github.com/user-attachments/assets/3b67092d-cafa-45b0-bda5-f9c7834b84c7" />
+
 
 [**OpenGithub社区**](https://opengithub.cn/): 连接用户和开源的社区,提供Github[榜单趋势](https://opengithub.cn/#rank)、开源[用户自荐](https://opengithub.cn/community/repos)、[热门作者](https://opengithub.cn/community/contributors)推荐 以及数据分析,让每一个开源项目被发现、被看见.
 

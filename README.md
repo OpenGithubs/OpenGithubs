@@ -26,13 +26,13 @@
 
 > 三、**🫵推荐你的开源项目**: [**PR参与**](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
 
-➡️ [用户推荐项目列表 (291个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) >> [社区用户项目列表]([https://opengithub.cn/community/contributors](https://opengithub.cn/community/contributors))
+➡️ [用户推荐项目列表 (291个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) >> [**查看社区**](https://opengithub.cn/community/repos)
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
 🏆 **热门作者推荐**:
 
-➡️ [所有热门作者 (59个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)  >> [社区热门贡献者](https://opengithub.cn/community/contributors)
+➡️ [所有热门作者 (59个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) >> [**查看社区**](https://opengithub.cn/community/contributors)
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
 

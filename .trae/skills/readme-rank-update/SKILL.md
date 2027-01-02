@@ -1,16 +1,17 @@
 ---
 name: readme-rank-update
-description: 更新 OpenGithubs README 的期刊速览、榜单数据与作者热门推荐。当用户要求刷新日更/周更/月更期刊链接、刷新日榜周榜月榜、按 PR 新增推荐条目、补充项目标签或调整推荐时间时使用。不用于其他 README 内容改动。
+description: 更新 OpenGithubs README 的期刊速览、榜单数据、首页最新推荐 10 条与作者热门推荐。当用户要求刷新日更/周更/月更期刊链接、刷新日榜周榜月榜、同步 Awesome-OpenRepos 最新推荐、按 PR 新增推荐条目或调整推荐时间时使用。不用于其他 README 内容改动。
 ---
 
 # README 期刊、榜单与作者推荐更新
 
-只改 `README.md` 这四处，其余章节不动：
+只改 `README.md` 这五处，其余章节不动：
 
 1. `> 一、**Github 开源趋势速览**` 表格（日更 / 周更 / 月更）
 2. `> 二、**社区榜单数据**` 表格与「更新于」日期
 3. `> 三、**🫵推荐你的开源项目**` 里的推荐列表数量
-4. `🏆 **热门作者推荐**` 表格与 `所有热门作者 (N个)` 数量
+4. `> 三、**🫵推荐你的开源项目**` 里的「最新推荐」表格（最新 10 条）
+5. `🏆 **热门作者推荐**` 表格与 `所有热门作者 (N个)` 数量
 
 ## 你需要提供什么
 
@@ -19,11 +20,12 @@ description: 更新 OpenGithubs README 的期刊速览、榜单数据与作者�
 | 全部更新 | 一句"更新 README" | 期刊期次与链接、三榜各前三、描述、数量、标签 |
 | 更新期刊 | 一句"更新期刊" | 日刊近 7 期、周刊近 6 周、月刊近 6 个月的日期与链接 |
 | 更新榜单 | 一句"更新榜单数据" | 期次日期、三榜各前三、项目地址、8-10 字描述、更新日期 |
+| 更新最新推荐 | 一句"更新最新推荐" | 上游最新 10 条（来自 Awesome-OpenRepos） |
 | 更新作者推荐 | 一句"更新作者热门推荐" | 最新 30 条、总数量、说明行（来自 Awesome-OpenContributors） |
 
 可选补充（不提供则用默认）：指定期次日期、描述角度、标签偏好、是否覆盖已有标签。
 
-默认约定：不说明就四处都检查并按节奏刷新；不说明标签就按「标签规则」判定；描述一律压到 8-10 个中文字。**只要改动 README，就必须顺带执行步骤 3 同步推荐列表数量**，即使你只点名了日刊、日榜或某几个 PR。
+默认约定：不说明就五处都检查并按节奏刷新；不说明标签就按「标签规则」判定；描述一律压到 8-10 个中文字。**只要改动 README，就必须顺带执行步骤 3 同步推荐列表数量**，即使你只点名了日刊、日榜或某几个 PR。
 
 ## 数据源与更新节奏
 
@@ -35,7 +37,8 @@ description: 更新 OpenGithubs README 的期刊速览、榜单数据与作者�
 | 社区日榜 | https://github.com/discoverhubgroup/product-daily-rank | 每天 1 次 |
 | 社区周榜 | https://github.com/discoverhubgroup/product-weekly-rank | 每周一 1 次 |
 | 社区月榜 | https://github.com/discoverhubgroup/product-monthly-rank | 每月 1 号 1 次 |
-| 用户推荐 PR | https://github.com/OpenGithubs/weekly/pulls | 实时 |
+| 用户推荐总列表 | https://github.com/OpenGithubs/Awesome-OpenRepos | 实时 |
+| 最新推荐 10 条 | https://github.com/OpenGithubs/Awesome-OpenRepos | 实时 |
 | 热门作者推荐 | https://github.com/OpenGithubs/Awesome-OpenContributors | 实时 |
 
 节奏的含义：只有到了更新日才可能出新一期。没出新一期时保留 README 原值，不要为了"每天都变"而改动。
@@ -113,8 +116,8 @@ TOP_N=5 bash scripts/github_info.sh rank daily   # 需要更多名次时
 bash scripts/github_info.sh count        # 输出示例：用户推荐项目列表 (137个)
 ```
 
-- 数量来自 `recommedlist-Readme.md` 标题 `## 二、用户推荐项目列表 (N个)`，与 README 现有数字不同就改成新值。
-- README 写成 `➡️ [用户推荐项目列表 (N个)](源链接)`，只改数字，链接不动。
+- 数量来自上游 Awesome-OpenRepos README 标题 `## 用户推荐项目列表 (N个)`，与 README 现有数字不同就改成新值。
+- README 写成 `➡️ [用户推荐项目列表 (N个)](https://github.com/OpenGithubs/Awesome-OpenRepos)`，只改数字，链接不动。
 - 取不到时用 WebFetch 核对标题；仍失败保留原数字并在回复中说明「数量未同步」。
 
 ## 步骤 4 — 作者热门推荐表格
@@ -135,7 +138,25 @@ bash scripts/github_info.sh count        # 输出示例：用户推荐项目列�
 📅 本榜单展示社区热门作者最新 30 条推荐，每天至少推荐 1 位作者。
 ```
 
-6. 上游不足 30 条时全部展示；不再按 30 天时间窗口裁剪行，也不按 PR 号排序。
+6. 上游不足 30 条时全部展示；不再按 30 天时间窗口裁剪行，不按 PR 号排序。
+
+## 步骤 5 — 首页最新推荐 10 条
+
+数据源为 `https://github.com/OpenGithubs/Awesome-OpenRepos` 的 `README.md`（上游表格已按 PR 编号倒序）。
+
+1. 读取上游推荐表数据行（本地 `../Awesome-OpenRepos/README.md` 已 pull 时直接读，否则走 `scripts/github_info.sh latest` 或 raw/API）。
+2. 取前 10 行整表照抄（8 列：`#PR | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页`），不改写、不重排、不截断链接。
+3. 表格位置：`三、**🫵推荐你的开源项目**` 区域内「对每周收集开源项目…」段落之后、`🏆 **热门作者推荐**:` 之前；标题固定 `**最新推荐**:`，表头与分隔线固定：
+
+```
+**最新推荐**:
+
+| #PR | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
+|---|---|---|---|---|---|---|---|
+```
+
+4. 每次更新把表格数据行整表替换为上游最新前 10 行；上游不足 10 行时全部展示。
+5. 上游 #PR 链接、详情页绝对路径原样保留。
 
 ## 标签规则
 
@@ -157,7 +178,8 @@ bash scripts/github_info.sh count        # 输出示例：用户推荐项目列�
 ```bash
 bash scripts/github_info.sh issues daily|weekly|monthly [N]   # 期刊近期期次 + 当期链接
 bash scripts/github_info.sh rank all|daily|weekly|monthly      # 期次 + 更新节奏 + 是否最新 + 前三
-bash scripts/github_info.sh count                              # 用户推荐项目列表总数
+bash scripts/github_info.sh count                              # 用户推荐项目列表总数（Awesome-OpenRepos）
+bash scripts/github_info.sh latest                             # Awesome-OpenRepos 最新 10 条表格行
 bash scripts/github_info.sh repo owner/name [...]               # stars、created_at、description
 bash scripts/github_info.sh pr owner/repo <pr_number> [...]     # created/merged(UTC+8)、作者、标题
 ```
@@ -177,7 +199,8 @@ bash scripts/github_info.sh pr owner/repo <pr_number> [...]     # created/merged
 
 - 期刊表三类链接均可用，日刊无未来日期，月刊不含当月。
 - 榜单「更新于」为今天，日/周/月三行均为各自最新一期前三，描述 8-10 字。
-- 推荐列表数量是本次 `count` 跑出的最新值，不是上次留下的旧数字。
+- 推荐列表数量是本次 `count` 跑出的最新值（来自 Awesome-OpenRepos），不是上次留下的旧数字。
+- 首页「最新推荐」为 Awesome-OpenRepos 表格前 10 行，8 列表头，PR 链接与详情绝对地址与上游逐字一致。
 - 作者推荐表为 Awesome-OpenContributors 最新 30 条（上游不足 30 条时为全部），顺序与上游一致。
 - `所有热门作者 (N个)` 的 N 等于上游表格总行数。
 - 标签与星数/增速吻合，无依据的不加。

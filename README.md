@@ -9,24 +9,24 @@
 
 | 类型 | 展示时间 | 日期速览 |
 |---|---|---|
-| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`12-31`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261231.md) [`12-30`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261230.md) [`12-29`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261229.md) [`12-28`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261228.md) [`12-27`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261227.md) [`12-26`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261226.md) [`12-25`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261225.md) |
+| 📅 [Github日刊](https://github.com/OpenGithubs/github-daily-rank) | 近 7 天 | [`01-01`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2027/01/20270101.md) [`12-31`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261231.md) [`12-30`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261230.md) [`12-29`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261229.md) [`12-28`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261228.md) [`12-27`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261227.md) [`12-26`](https://github.com/OpenGithubs/github-daily-rank/blob/main/2026/12/20261226.md) |
 | 🗓 [Github周刊](https://github.com/OpenGithubs/github-weekly-rank) | 近 6 周 | [`12-28`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261228.md) [`12-21`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) [`12-14`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) [`12-07`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) [`11-30`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261130.md) [`11-24`](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) |
 | 🗓 [Github月刊](https://github.com/OpenGithubs/github-monthly-rank) | 近 6 个月 | [`12月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/12.md) [`11月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/11.md) [`10月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/10.md) [`09月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/09.md) [`08月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/08.md) [`07月`](https://github.com/OpenGithubs/github-monthly-rank/blob/main/2026/07.md) |
 
-> 二、**社区榜单数据**(更新于2027-01-01)
+> 二、**社区榜单数据**(更新于2027-01-02)
 
 ➡️ **社区Github** : [日榜](https://github.com/discoverhubgroup/product-daily-rank)、[周榜](https://github.com/discoverhubgroup/product-weekly-rank)、[月榜](https://github.com/discoverhubgroup/product-monthly-rank)
 
 | 榜单 | 🥇 | 🥈 | 🥉 |
 |---|---|---|---|
-| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [everything](https://github.com/HeyPuter/everything) 开源软件从零重造项目 | [tinydroid](https://github.com/zhinea/tinydroid) 50MB内存运行安卓模拟器 | [smooth](https://github.com/fursonek/smooth) Win11桌面美化工具 |
+| 📅 [日榜](https://discoverhub.cn/trend/github/rank?type=2) | [smooth](https://github.com/fursonek/smooth) Win11桌面美化工具 | [PocketNT](https://github.com/everettjf/PocketNT) 安卓免虚拟机运行Win程序 | [tinydroid](https://github.com/zhinea/tinydroid) 50MB内存运行安卓模拟器 |
 | 🗓 [周榜](https://discoverhub.cn/trend/github/rank?type=4) | [rattle](https://github.com/anthropics/rattle) Rattle开发工具组件 | [mitnc](https://github.com/the-shop/mitnc) MITNC开源许可协议 | [NoModem](https://github.com/jonathanmuller/NoModem) ESP32软件定义LTE |
 | 🗓 [月榜](https://discoverhub.cn/trend/github/rank?type=6) | [freefall](https://github.com/walidboulanouar/freefall) macOS语音屏幕桌面代理 | [forma](https://github.com/wrong-nebula/forma) 面向AI智能体的无头Blender | [rattle](https://github.com/anthropics/rattle) Rattle开发工具组件 |
 
 
 > 三、**🫵推荐你的开源项目**: [**PR参与**](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
 
-➡️ [用户推荐项目列表 (277个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
+➡️ [用户推荐项目列表 (283个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) 
 
 对每周收集开源项目会通过社区平台([公众号](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzUwOTU1MTQ3MQ==&action=getalbum&album_id=4044188567122132998&scene=126&sessionid=#wechat_redirect)、[知乎](https://www.zhihu.com/people/OpenGithub)、[头条](https://www.toutiao.com/c/user/token/MS4wLjABAAAAmvfOws0L3K53LliyFX5JSmIS3b8RmD4dj_uwATFbgu4/)、[discoverhub社区](https://discoverhub.cn))不定期发布,帮助大家宣传开源项目,让更多人了解和使用,大家积极关注社区频道,一起参与进来!🎉
 
@@ -38,6 +38,7 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2027-01-01 | <img src="https://github.com/poopsterbate.png?size=24" width="24" height="24" alt="poopsterbate" /> [poopsterbate](https://github.com/poopsterbate) ([#607](https://github.com/OpenGithubs/weekly/pull/607)) | 离线拼音输入法带声调释义 | [Rustype](https://github.com/poopsterbate/Rustype) ✨ | 开源离线拼音输入法，在候选窗里显示声调和英文释义，支持 Windows、macOS 和 Linux。 |
 | 2027-01-01 | <img src="https://github.com/Rydersel.png?size=24" width="24" height="24" alt="Rydersel" /> [Rydersel](https://github.com/Rydersel) ([#601](https://github.com/OpenGithubs/weekly/pull/601)) | 动态调暗高亮静止区域防烧屏 | [Candela](https://github.com/Rydersel/Candela) ✨ | 免费开源的macOS显示器管理工具，把屏幕分成240区动态调暗高亮静止区域，降低OLED烧屏风险。 |
 | 2027-01-01 | <img src="https://github.com/luozong206-beep.png?size=24" width="24" height="24" alt="luozong206-beep" /> [luozong206-beep](https://github.com/luozong206-beep) ([#596](https://github.com/OpenGithubs/weekly/pull/596)) | 全离线高考物理复习与A4出卷 | [物理工作台](https://github.com/luozong206-beep/gaokao-physics-workbench) ✨ | 零后端、零广告、全离线的高中物理原生Android复习工作台，附带免下载浏览器双栏A4出卷器。 |
 | 2026-12-31 | <img src="https://github.com/Yvsleyen00941.png?size=24" width="24" height="24" alt="Yvsleyen00941" /> [Yvsleyen00941](https://github.com/Yvsleyen00941) ([#595](https://github.com/OpenGithubs/weekly/pull/595)) | 发烫应用窗口亮起提醒光 | [Ember](https://github.com/Yvsleyen00941/Ember) ✨ | 哪个应用让电脑发烫或占满内存，就在其窗口底部亮起一道短暂的光并说明是谁，Mac与Windows双端原生、不联网。 |
@@ -91,10 +92,6 @@
 | 2026-12-09 | <img src="https://github.com/fengyiqicoder.png?size=24" width="24" height="24" alt="fengyiqicoder" /> [fengyiqicoder](https://github.com/fengyiqicoder) ([#297](https://github.com/OpenGithubs/weekly/pull/297)) | Claude Fable 5.2作品清单 | [awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) ✨ | 收集 Claude Fable 5.2 创作的 304 个可直接在浏览器打开的游戏、3D 场景和网页工具，以及 175 个视频演示；每项附动图预览、作者和原帖链接。 |
 | 2026-12-08 | <img src="https://github.com/zheznanohana.png?size=24" width="24" height="24" alt="zheznanohana" /> [zheznanohana](https://github.com/zheznanohana) ([#291](https://github.com/OpenGithubs/weekly/pull/291)) | Windows 原生 AirDrop 互传工具 | [nekodrop](https://github.com/zheznanohana/nekodrop) 🔥 | 利用笔记本自带无线网卡，让 Windows 原生收发苹果 AirDrop，并支持多种跨平台文件互传协议。 |
 | 2026-12-05 | <img src="https://github.com/erkamyaman.png?size=24" width="24" height="24" alt="erkamyaman" /> [erkamyaman](https://github.com/erkamyaman) ([#277](https://github.com/OpenGithubs/weekly/pull/277)) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) 🚀⭐ | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |
-| 2026-12-02 | <img src="https://github.com/EthanYoQ.png?size=24" width="24" height="24" alt="EthanYoQ" /> [EthanYoQ](https://github.com/EthanYoQ) ([#257](https://github.com/OpenGithubs/weekly/pull/257)) | 长篇小说写作工作台 | [Pagekin](https://github.com/EthanYoQ/Pagekin) 🔥⭐ | 开源小说写作软件，将人物设定、章节规划、正文生成、审稿和修订整合在桌面工作流中。 |
-| 2026-12-02 | <img src="https://github.com/yvonneyx.png?size=24" width="24" height="24" alt="yvonneyx" /> [yvonneyx](https://github.com/yvonneyx) ([#260](https://github.com/OpenGithubs/weekly/pull/260)) | AI原生数据分析可视化框架 | [AVA](https://github.com/antvis/AVA) ✨ | AntV 开源的数据分析与可视化框架，支持应用和 AI Agent 接入数据、执行分析并生成图表。 |
-| 2026-12-02 | <img src="https://github.com/LingyiChen-AI.png?size=24" width="24" height="24" alt="LingyiChen-AI" /> [LingyiChen-AI](https://github.com/LingyiChen-AI) ([#256](https://github.com/OpenGithubs/weekly/pull/256)) | AI简历模拟面试平台 | [JadeAI](https://github.com/LingyiChen-AI/JadeAI) ⭐ | 开源 AI 简历编辑与模拟面试平台，提供简历模板、JD 匹配与 ATS 评分，支持 Docker 部署和本地桌面版。 |
-| 2026-12-02 | <img src="https://github.com/wybaby168.png?size=24" width="24" height="24" alt="wybaby168" /> [wybaby168](https://github.com/wybaby168) ([#254](https://github.com/OpenGithubs/weekly/pull/254)) | 浏览器文件预览组件 | [File Viewer](https://github.com/flyfish-dev/file-viewer) 👍 | 企业与私有化环境中的纯前端文件预览组件，支持 Office、PDF、CAD 等格式。 |
 
 
 > 四、**社区推荐**

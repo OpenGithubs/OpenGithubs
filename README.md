@@ -32,7 +32,7 @@
 
 🏆 **热门作者推荐**:
 
-➡️ [所有热门作者 (59个)](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md) >> [**查看社区**](https://opengithub.cn/community/contributors)
+➡️ [所有热门作者 (59个)](https://github.com/OpenGithubs/Awesome-OpenContributors) >> [**查看社区**](https://opengithub.cn/community/contributors)
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
 
